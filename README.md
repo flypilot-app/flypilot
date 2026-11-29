@@ -18,7 +18,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 <img src="https://img.shields.io/badge/Windows-10_%7C_11-1C211D?style=flat-square&labelColor=0F1612&logo=windows&logoColor=E9C46A" alt="Windows 10 | 11">
 <img src="https://img.shields.io/badge/C%23-.NET-1C211D?style=flat-square&labelColor=0F1612&logo=dotnet&logoColor=E9C46A" alt="C# .NET">
 <img src="https://img.shields.io/badge/Language-EN_%7C_TR-1C211D?style=flat-square&labelColor=0F1612" alt="EN | TR">
-<img src="https://img.shields.io/badge/License-2_PCs-1C211D?style=flat-square&labelColor=0F1612" alt="2 PCs per license">
+<img src="https://img.shields.io/badge/License-1_PC-1C211D?style=flat-square&labelColor=0F1612" alt="1 PC per license">
 
 </div>
 
@@ -55,7 +55,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <details>
 <summary><b>How many computers can I use?</b></summary>
-<br>One license works on 2 PCs, for example your home and your work computer.
+<br>One license key works on one PC (lifetime, one-time payment). Changing PCs? Support resets your key. Refunds within 24 hours — see <a href="https://flypilot-app.github.io/flypilot/terms.html">Terms &amp; Refunds</a>.
 </details>
 
 <details>
