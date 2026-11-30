@@ -146,8 +146,6 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .th .sw i{border-radius:8px;display:block}.th .sw div{display:grid;gap:8px;grid-template-rows:20px 1fr 1fr}
 .th footer{padding:12px 16px;display:flex;justify-content:space-between;font-size:14px;font-weight:600}
 .th footer span{color:var(--dim);font-weight:500;font-size:12px}
-.th.pack{opacity:.6;border-style:dashed}.th.pack footer span{color:var(--gold,#E9C46A)}
-.th .inc{color:#62DE8B!important}
 
 /* price */
 .price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(32px,6vw,80px);align-items:center}
@@ -158,6 +156,14 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .ticket ul{list-style:none;padding:0;margin:24px 0 28px;display:grid;gap:12px;font-size:15px}
 .ticket li{display:flex;gap:12px;align-items:center}.ticket li svg{color:var(--on);width:18px;height:18px;flex:none}
 .ticket .btn{width:100%;justify-content:center}
+.ticket .amt s{display:block;font:500 22px var(--f-body);color:var(--dim);-webkit-text-fill-color:var(--dim);margin-bottom:4px}
+.camp{display:inline-flex;gap:8px;align-items:center;margin-top:4px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:rgba(233,196,106,.08);color:var(--gold-hi);font:600 13px var(--f-body)}
+.camp [data-fp-countdown]{color:var(--ink);font-family:var(--f-mono);font-weight:500}
+.other-pay{margin-top:14px;font-size:13.5px;color:var(--mute);text-align:center}
+.other-pay a{color:var(--gold-hi);text-decoration:none;border-bottom:1px dotted var(--line2)}
+.announce{display:flex;justify-content:center;padding:7px 16px;background:linear-gradient(90deg,#B98A33,#E9C46A,#B98A33);font:600 13.5px var(--f-body)}
+.announce a{color:#1F1704;text-decoration:none}
+[hidden]{display:none!important}
 .soon{position:absolute;top:-13px;right:26px;background:var(--bg);border:1px solid var(--line2);color:var(--gold);font:600 11px var(--f-body);letter-spacing:.2em;padding:6px 12px;border-radius:999px;text-transform:uppercase}
 
 /* trust */
@@ -214,10 +220,11 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
 </svg>
 
 <nav id="nav">
+  <div class="announce" data-fp-announce hidden><a href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy></a></div>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="FlyPilot home"><img src="assets/wing.png" alt=""><b class="gold">FLYPILOT</b></a>
     <div class="links"><a href="#hub">The Hub</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
-    <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot">Get FlyPilot</a>
+    <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy>Get FlyPilot</a>
   </div>
 </nav>
 
@@ -233,7 +240,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="slogan">One pilot. Every client.</div>
     <p class="lead">Multi-client automation for Windows. Run every game window from one elegant Hub — heal, buff, potions, targeting and more, while you play the one that matters.</p>
     <div class="cta">
-      <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot"><svg class="ico"><use href="#i-bag"/></svg>Get FlyPilot — €24.99</a>
+      <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy><svg class="ico"><use href="#i-bag"/></svg>Get FlyPilot — <span data-fp-price>€24.99</span></a>
       <a class="btn btn-ghost" href="https://www.youtube.com/@flypilotapp"><svg class="ico"><use href="#i-play"/></svg>Watch the teaser</a>
     </div>
     <div class="trust">
@@ -315,7 +322,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="center reveal">
       <div class="kick">Themes</div>
       <h2 style="margin-top:14px">Your cockpit, <span class="gold">your style</span></h2>
-      <p class="lead" style="margin-top:18px">Every license includes the Gold theme. Extra theme packs are available as add-ons for the full version — each one changes far more than colours: controls, typography and the Hub itself take on a different character.</p>
+      <p class="lead" style="margin-top:18px">Each theme changes far more than colours — controls, typography and the Hub itself take on a different character.</p>
     </div>
     <div class="themes" id="themes"></div>
   </div>
@@ -331,7 +338,8 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="ticket reveal">
       <span class="soon">Launching soon</span>
       <div class="kick">FlyPilot license</div>
-      <div class="amt gold">€24.99<small>lifetime</small></div>
+      <div class="amt gold"><s data-fp-old hidden></s><span data-fp-price>€24.99</span><small>lifetime</small></div>
+      <div class="camp" data-fp-campaign hidden><span data-fp-campaign-name></span><span data-fp-countdown></span></div>
       <ul>
         <li><svg><use href="#i-check"/></svg>All modules &amp; tools included</li>
         <li><svg><use href="#i-check"/></svg>1 PC per license · free PC transfer</li>
@@ -339,7 +347,8 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
         <li><svg><use href="#i-check"/></svg>English &amp; Türkçe interface + built-in help</li>
         <li><svg><use href="#i-check"/></svg>Instant delivery via Gumroad</li>
       </ul>
-      <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot"><svg class="ico"><use href="#i-bag"/></svg>Get FlyPilot</a>
+      <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy><svg class="ico"><use href="#i-bag"/></svg>Get FlyPilot</a>
+      <div class="other-pay" data-fp-other hidden>Other ways to pay: <span data-fp-other-links></span></div>
       <div class="req">Windows 10 (version 1903 or later) or Windows 11, 64-bit · no installation · very light on resources (about 2% CPU in our tests)</div>
     </div>
   </div>
@@ -388,14 +397,14 @@ document.getElementById('clients').innerHTML=cls.map(c=>`<div class="cl"><header
 const mods=[['heal','Heal',1],['shield','Buff',1],['coin','Potion',1],['target','Tab',0],['hub','Auto',1],['win','Follow',1]];
 document.getElementById('mods').innerHTML=mods.map(m=>`<div class="mod${m[2]?' on':''}">${ic(m[0])}<span>${m[1]}</span><i class="tg"></i><em>${m[2]?'Active':'Off'}</em></div>`).join('');
 
-const themes=[['Gold','Included with every license','#0A0F0C','#1C211D','#E9C46A','#62DE8B',0],['Theme pack','Add-on · full version','#0B0B0C','#1A1A1C','#F07A2E','#F5B04A',1],['Theme pack','Add-on · full version','#0F1B2D','#16263E','#4C8DF0','#9CC2FF',1],['Theme pack','Add-on · full version','#F3F4F2','#FFFFFF','#2F6FE0','#C9D3E3',1]];
-document.getElementById('themes').innerHTML=themes.map(t=>`<div class="th reveal${t[6]?' pack':''}"><div class="sw" style="background:${t[2]}"><i style="background:${t[3]}"></i><div><i style="background:${t[4]}"></i><i style="background:${t[3]}"></i><i style="background:${t[3]};border:1px solid ${t[5]}55"></i></div></div><footer>${t[0]}<span class="${t[6]?'':'inc'}">${t[1]}</span></footer></div>`).join('');
+const themes=[['Gold','Default','#0A0F0C','#1C211D','#E9C46A','#62DE8B'],['Ember','Dark · warm','#0B0B0C','#1A1A1C','#F07A2E','#F5B04A'],['Classic','Familiar layout','#0F1B2D','#16263E','#4C8DF0','#9CC2FF'],['Light','Bright & clean','#F3F4F2','#FFFFFF','#2F6FE0','#C9D3E3']];
+document.getElementById('themes').innerHTML=themes.map(t=>`<div class="th reveal"><div class="sw" style="background:${t[2]}"><i style="background:${t[3]}"></i><div><i style="background:${t[4]}"></i><i style="background:${t[3]}"></i><i style="background:${t[3]};border:1px solid ${t[5]}55"></i></div></div><footer>${t[0]}<span>${t[1]}</span></footer></div>`).join('');
 
 const faqs=[
  ['Compatibility — which games does it work with?','FlyPilot works with Windows PC games that run in a window or borderless window, one or many at the same time. It reads health / mana bars, colours, numbers and icons from the screen and presses your keys — so you can adapt it to a game with the live area editor and your own keys and colours. Tab targeting or screen scanning, one or two monitors, any resolution.'],
  ['What do I need to run it?','Windows 10 (version 1903 or later) or Windows 11, 64-bit · no installation · very light on resources (about 2% CPU in our tests). Unzip, run FlyPilot.exe and enter your license key — nothing else to install.'],
- ['Windows says “Windows protected your PC”. What do I do?','FlyPilot is new and not code-signed yet, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.'],
- ['Is it safe? (VirusTotal)','Every release is scanned on VirusTotal. The FlyPilot program (App\\FlyPilot.exe, <a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25" target="_blank" rel="noopener">0/68</a>) and its main library (<a href="https://www.virustotal.com/gui/file/b97132ff7c61895c501bb9264e88c5ccef802576591af0f7cb7a78c4513278cd" target="_blank" rel="noopener">FlyPilot.dll</a>) are clean. The small launcher that starts the program and installs updates is flagged by 3 machine-learning scanners out of 67 (<a href="https://www.virustotal.com/gui/file/8743b07ff2f31f8776d2c36b4a59494c2f126cd29034d2fb22c4bb6d1bbbf223" target="_blank" rel="noopener">report</a>) — a common false positive for new, unsigned programs. SHA-256 of FlyPilot_1.1.1.zip: <code style="word-break:break-all">0801b5bc735cd65553447db6d77396b1b012b9ab5f1b1eefc11ceb8ce723f7b9</code>'],
+ ['Windows says “Windows protected your PC”. What do I do?','FlyPilot is new and not code-signed, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.'],
+ ['Is it safe? (VirusTotal)','Every release is scanned on VirusTotal. The FlyPilot program (App\\FlyPilot.exe, <a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25" target="_blank" rel="noopener">0/68</a>) and its main library (<a href="https://www.virustotal.com/gui/file/b97132ff7c61895c501bb9264e88c5ccef802576591af0f7cb7a78c4513278cd" target="_blank" rel="noopener">FlyPilot.dll</a>) are clean. The small launcher that starts the program and installs updates is flagged by 3 machine-learning scanners out of 67 (<a href="https://www.virustotal.com/gui/file/8743b07ff2f31f8776d2c36b4a59494c2f126cd29034d2fb22c4bb6d1bbbf223" target="_blank" rel="noopener">report</a>) — a common false positive for new, unsigned programs. No signature-based antivirus (including Microsoft Defender) detects anything. SHA-256 of FlyPilot_1.1.1.zip: <code style="word-break:break-all">6a7394f35676d8469a4f41c913d7c7e7b19acc25aa94c7decf08f4e48c452109</code>'],
  ['How does it work — does it change game files?','No. FlyPilot reads what is on your screen and presses keys and mouse buttons for you, the same way you would. It never reads or changes game memory or files. Please check the rules of the game you play before using any automation.'],
  ['How many computers can I use?','One license key works on one PC (lifetime, one-time payment, free updates). Changing PCs or reinstalling Windows? Email support and we reset your key for free. Refunds within 24 hours — see <a href="terms.html">Terms &amp; Refunds</a>.'],
  ['Where do I get help?','The built-in help (“Having a problem?”) and first-run tour cover every setting. For anything else, email flypilot.support@gmail.com and attach the diagnostics package (one click in the program).']];
@@ -420,5 +429,6 @@ function tick(){cx.clearRect(0,0,W,H);for(const p of pts){p.y-=p.v*devicePixelRa
 const ro=new ResizeObserver(size);ro.observe(cv);size();tick();
 }
 </script>
+<script src="pricing.js" defer></script>
 </body>
 </html>

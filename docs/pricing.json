@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "updated_utc": "2026-11-30T19:00:00Z",
+  "currency": "EUR",
+  "main_channel": "gumroad",
+  "channels": [
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "type": "gumroad",
+      "status": "active",
+      "currency": "EUR",
+      "store_url": "https://flypilot4.gumroad.com",
+      "caps": { "codes": "auto", "list_price": "manual", "sales": "auto", "license": "auto" },
+      "products": {
+        "flypilot": { "url": "https://flypilot4.gumroad.com/l/flypilot", "ref": "pmHVwnqZ_rDJVdmJXts-FQ==" }
+      }
+    }
+  ],
+  "products": [
+    { "id": "flypilot", "name": { "en": "FlyPilot license", "tr": "FlyPilot lisansı" }, "list_price": 24.99, "main": true }
+  ],
+  "campaigns": [],
+  "recurring": [],
+  "banner": {
+    "enabled": true,
+    "title": { "en": "{name} SALE", "tr": "{name} İNDİRİMİ" },
+    "button": { "en": "BUY NOW", "tr": "HEMEN AL" }
+  },
+  "price_history": [
+    { "product": "flypilot", "price": 24.99, "from_utc": "2026-11-01T00:00:00Z" }
+  ],
+  "badge": { "label": "GET FLYPILOT", "message": "€24.99", "color": "E9C46A" }
+}
