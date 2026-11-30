@@ -19,6 +19,8 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 <img src="https://img.shields.io/badge/C%23-.NET-1C211D?style=flat-square&labelColor=0F1612&logo=dotnet&logoColor=E9C46A" alt="C# .NET">
 <img src="https://img.shields.io/badge/Language-EN_%7C_TR-1C211D?style=flat-square&labelColor=0F1612" alt="EN | TR">
 <img src="https://img.shields.io/badge/License-1_PC-1C211D?style=flat-square&labelColor=0F1612" alt="1 PC per license">
+<br>
+<a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25"><img src="https://img.shields.io/badge/VirusTotal-program_0%2F68_·_v1.1.1-1C211D?style=flat-square&labelColor=0F1612&logo=virustotal&logoColor=E9C46A" alt="VirusTotal: FlyPilot program 0/68"></a>
 
 </div>
 
@@ -39,8 +41,18 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 <h2 align="center">Questions, answered</h2>
 
 <details>
-<summary><b>Which games does FlyPilot work with?</b></summary>
-<br>FlyPilot is built for multi-client games on Windows. Areas, colours and keys are fully configurable, so it adapts to many games — not just one.
+<summary><b>Compatibility — which games does it work with?</b></summary>
+<br>FlyPilot works with Windows PC games that run in a window or borderless window, one or many at the same time. It reads health / mana bars, colours, numbers and icons from the screen and presses your keys — adapt it to a game with the live area editor and your own keys and colours. Tab targeting or screen scanning, one or two monitors, any resolution.
+</details>
+
+<details>
+<summary><b>Windows says “Windows protected your PC”. What do I do?</b></summary>
+<br>FlyPilot is new and not code-signed yet, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.
+</details>
+
+<details>
+<summary><b>Is it safe? (VirusTotal)</b></summary>
+<br>Every release is scanned on VirusTotal. The FlyPilot program (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25">0/68</a>) and its main library (<a href="https://www.virustotal.com/gui/file/b97132ff7c61895c501bb9264e88c5ccef802576591af0f7cb7a78c4513278cd">FlyPilot.dll</a>) are clean. The small launcher that starts the program and installs updates is flagged by 3 machine-learning scanners out of 67 (<a href="https://www.virustotal.com/gui/file/8743b07ff2f31f8776d2c36b4a59494c2f126cd29034d2fb22c4bb6d1bbbf223">report</a>) — a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.1.zip</code>: <code>0801b5bc735cd65553447db6d77396b1b012b9ab5f1b1eefc11ceb8ce723f7b9</code>
 </details>
 
 <details>
@@ -50,7 +62,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <details>
 <summary><b>What do I need to run it?</b></summary>
-<br>A Windows 10 or Windows 11 PC. Unzip, run <code>FlyPilot.exe</code> and enter your license key — nothing else to install.
+<br>Windows 10 (version 1903 or later) or Windows 11, 64-bit · no installation · very light on resources (about 2% CPU in our tests). Unzip, run <code>FlyPilot.exe</code> and enter your license key — nothing else to install.
 </details>
 
 <details>
