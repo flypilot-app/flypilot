@@ -9,7 +9,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <br>
 
-<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="https://img.shields.io/badge/GET_FLYPILOT-%E2%82%AC24.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Get FlyPilot — €24.99"></a>&nbsp;
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fflypilot-app.github.io%2Fflypilot%2Fstatus.json&query=%24.badge.message&label=GET%20FLYPILOT&color=E9C46A&style=for-the-badge&labelColor=0F1612&cacheSeconds=900" alt="Get FlyPilot"></a>&nbsp;
 <a href="https://www.youtube.com/@flypilotapp"><img src="https://img.shields.io/badge/WATCH_THE_TEASER-YouTube-E9C46A?style=for-the-badge&logo=youtube&logoColor=E9C46A&labelColor=0F1612" alt="Watch the teaser"></a>&nbsp;
 <a href="https://flypilot-app.github.io/flypilot/"><img src="https://img.shields.io/badge/WEBSITE-flypilot-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Website"></a>
 
@@ -32,9 +32,9 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <img src="media/sec_how.jpg" alt="Ready for take-off in minutes" width="100%">
 
-<img src="media/sec_themes.jpg" alt="Gold theme included — extra theme packs as add-ons" width="100%">
+<img src="media/sec_themes.jpg" alt="Your cockpit, your style" width="100%">
 
-<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing.jpg" alt="Rise above the grind — €24.99" width="100%"></a>
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing_noprice.jpg" alt="Rise above the grind — one-time payment, lifetime license" width="100%"></a>
 
 <br>
 
@@ -47,12 +47,12 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <details>
 <summary><b>Windows says “Windows protected your PC”. What do I do?</b></summary>
-<br>FlyPilot is new and not code-signed yet, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.
+<br>FlyPilot is new and not code-signed, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.
 </details>
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>Every release is scanned on VirusTotal. The FlyPilot program (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25">0/68</a>) and its main library (<a href="https://www.virustotal.com/gui/file/b97132ff7c61895c501bb9264e88c5ccef802576591af0f7cb7a78c4513278cd">FlyPilot.dll</a>) are clean. The small launcher that starts the program and installs updates is flagged by 3 machine-learning scanners out of 67 (<a href="https://www.virustotal.com/gui/file/8743b07ff2f31f8776d2c36b4a59494c2f126cd29034d2fb22c4bb6d1bbbf223">report</a>) — a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.1.zip</code>: <code>0801b5bc735cd65553447db6d77396b1b012b9ab5f1b1eefc11ceb8ce723f7b9</code>
+<br>Every release is scanned on VirusTotal. The FlyPilot program (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25">0/68</a>) and its main library (<a href="https://www.virustotal.com/gui/file/b97132ff7c61895c501bb9264e88c5ccef802576591af0f7cb7a78c4513278cd">FlyPilot.dll</a>) are clean. The small launcher that starts the program and installs updates is flagged by 3 machine-learning scanners out of 67 (<a href="https://www.virustotal.com/gui/file/8743b07ff2f31f8776d2c36b4a59494c2f126cd29034d2fb22c4bb6d1bbbf223">report</a>) — a common false positive for new, unsigned programs. No signature-based antivirus (including Microsoft Defender) detects anything.<br>SHA-256 of <code>FlyPilot_1.1.1.zip</code>: <code>6a7394f35676d8469a4f41c913d7c7e7b19acc25aa94c7decf08f4e48c452109</code>
 </details>
 
 <details>
