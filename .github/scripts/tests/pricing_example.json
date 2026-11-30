@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "updated_utc": "2026-11-30T19:00:00Z",
+  "currency": "EUR",
+  "main_channel": "gumroad",
+  "channels": [
+    {
+      "id": "gumroad", "name": "Gumroad", "type": "gumroad", "status": "active", "currency": "EUR",
+      "store_url": "https://flypilot4.gumroad.com",
+      "caps": { "codes": "auto", "list_price": "manual", "sales": "auto", "license": "auto" },
+      "products": {
+        "flypilot": { "url": "https://flypilot4.gumroad.com/l/flypilot", "ref": "pmHVwnqZ_rDJVdmJXts-FQ==" },
+        "themes": { "url": "https://flypilot4.gumroad.com/l/themes", "ref": "THEMES_REF" }
+      }
+    },
+    {
+      "id": "payhip", "name": "Payhip", "type": "payhip", "status": "active", "currency": "EUR",
+      "store_url": "https://payhip.com/flypilot",
+      "caps": { "codes": "unknown", "list_price": "unknown", "sales": "unknown", "license": "unknown" },
+      "products": { "flypilot": { "url": "https://payhip.com/b/AbCd", "ref": "AbCd" } }
+    },
+    {
+      "id": "shopier", "name": "Shopier", "type": "manual", "status": "active", "currency": "TRY",
+      "store_url": "https://www.shopier.com/flypilot",
+      "caps": { "codes": "manual", "list_price": "manual", "sales": "manual", "license": "manual" },
+      "products": { "flypilot": { "url": "https://www.shopier.com/123456", "ref": "", "price": 899 } }
+    }
+  ],
+  "products": [
+    { "id": "flypilot", "name": { "en": "FlyPilot license", "tr": "FlyPilot lisansı" }, "list_price": 24.99, "main": true },
+    { "id": "themes", "name": { "en": "Theme pack", "tr": "Tema paketi" }, "list_price": 4.99 }
+  ],
+  "campaigns": [
+    { "id": "xmas-2026", "name": { "en": "Christmas", "tr": "Yılbaşı" }, "product": "flypilot", "channels": ["gumroad", "payhip", "shopier"],
+      "price": 11.99, "channel_prices": { "shopier": 449 }, "start_utc": "2026-12-10T17:00:00Z", "end_utc": "2026-12-12T17:00:00Z",
+      "code": "XMAS1199", "status": "planned", "show": { "countdown": true, "banner": true, "announcement": true } },
+    { "id": "weekend-1212", "name": { "en": "Weekend", "tr": "Hafta sonu" }, "product": "flypilot", "channels": ["gumroad", "payhip"],
+      "price": 17.99, "start_utc": "2026-12-12T17:00:00Z", "end_utc": "2026-12-15T20:59:00Z", "code": "WEEKEND1799", "status": "planned" },
+    { "id": "newyear-2027", "name": { "en": "New year week", "tr": "Yeni yıl haftası" }, "product": "flypilot", "channels": ["gumroad", "shopier"],
+      "price": 14.99, "channel_prices": { "shopier": 549 }, "start_utc": "2026-12-25T21:00:00Z", "end_utc": "2027-01-02T20:59:00Z",
+      "code": "NEWYEAR1499", "max_uses": 100, "status": "planned" },
+    { "id": "themes-30", "name": { "en": "Themes −30%", "tr": "Tema %30" }, "product": "themes", "channels": ["gumroad"],
+      "price": 3.49, "start_utc": "2026-12-28T21:00:00Z", "end_utc": "2026-12-31T20:59:00Z", "code": "THEME30", "status": "planned" }
+  ],
+  "recurring": [
+    { "id": "firstweekend", "enabled": false, "name": { "en": "Weekend deal", "tr": "Ay başı hafta sonu" }, "product": "flypilot",
+      "channels": ["*"], "price": 19.99, "kind": "monthly_first_weekend", "start_time": "00:00", "duration_hours": 48, "code_prefix": "WKND" }
+  ],
+  "announcement": { "enabled": true, "text": { "en": "Christmas sale: −52% until Dec 12", "tr": "Yılbaşı indirimi: 12 Aralık'a kadar %52" },
+    "link": "https://flypilot4.gumroad.com/l/flypilot", "start_utc": "2026-12-10T17:00:00Z", "end_utc": "2026-12-12T17:00:00Z" },
+  "price_history": [ { "product": "flypilot", "price": 24.99, "from_utc": "2026-11-01T00:00:00Z" } ],
+  "badge": { "label": "GET FLYPILOT", "message": "€24.99", "color": "E9C46A" }
+}
