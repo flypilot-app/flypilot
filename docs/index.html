@@ -146,6 +146,8 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .th .sw i{border-radius:8px;display:block}.th .sw div{display:grid;gap:8px;grid-template-rows:20px 1fr 1fr}
 .th footer{padding:12px 16px;display:flex;justify-content:space-between;font-size:14px;font-weight:600}
 .th footer span{color:var(--dim);font-weight:500;font-size:12px}
+.th.pack{opacity:.6;border-style:dashed}.th.pack footer span{color:var(--gold,#E9C46A)}
+.th .inc{color:#62DE8B!important}
 
 /* price */
 .price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(32px,6vw,80px);align-items:center}
@@ -313,7 +315,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="center reveal">
       <div class="kick">Themes</div>
       <h2 style="margin-top:14px">Your cockpit, <span class="gold">your style</span></h2>
-      <p class="lead" style="margin-top:18px">Each theme changes far more than colours — controls, typography and the Hub itself take on a different character.</p>
+      <p class="lead" style="margin-top:18px">Every license includes the Gold theme. Extra theme packs are available as add-ons for the full version — each one changes far more than colours: controls, typography and the Hub itself take on a different character.</p>
     </div>
     <div class="themes" id="themes"></div>
   </div>
@@ -386,8 +388,8 @@ document.getElementById('clients').innerHTML=cls.map(c=>`<div class="cl"><header
 const mods=[['heal','Heal',1],['shield','Buff',1],['coin','Potion',1],['target','Tab',0],['hub','Auto',1],['win','Follow',1]];
 document.getElementById('mods').innerHTML=mods.map(m=>`<div class="mod${m[2]?' on':''}">${ic(m[0])}<span>${m[1]}</span><i class="tg"></i><em>${m[2]?'Active':'Off'}</em></div>`).join('');
 
-const themes=[['Gold','Default','#0A0F0C','#1C211D','#E9C46A','#62DE8B'],['Ember','Dark · warm','#0B0B0C','#1A1A1C','#F07A2E','#F5B04A'],['Classic','Familiar layout','#0F1B2D','#16263E','#4C8DF0','#9CC2FF'],['Light','Bright & clean','#F3F4F2','#FFFFFF','#2F6FE0','#C9D3E3']];
-document.getElementById('themes').innerHTML=themes.map(t=>`<div class="th reveal"><div class="sw" style="background:${t[2]}"><i style="background:${t[3]}"></i><div><i style="background:${t[4]}"></i><i style="background:${t[3]}"></i><i style="background:${t[3]};border:1px solid ${t[5]}55"></i></div></div><footer>${t[0]}<span>${t[1]}</span></footer></div>`).join('');
+const themes=[['Gold','Included with every license','#0A0F0C','#1C211D','#E9C46A','#62DE8B',0],['Theme pack','Add-on · full version','#0B0B0C','#1A1A1C','#F07A2E','#F5B04A',1],['Theme pack','Add-on · full version','#0F1B2D','#16263E','#4C8DF0','#9CC2FF',1],['Theme pack','Add-on · full version','#F3F4F2','#FFFFFF','#2F6FE0','#C9D3E3',1]];
+document.getElementById('themes').innerHTML=themes.map(t=>`<div class="th reveal${t[6]?' pack':''}"><div class="sw" style="background:${t[2]}"><i style="background:${t[3]}"></i><div><i style="background:${t[4]}"></i><i style="background:${t[3]}"></i><i style="background:${t[3]};border:1px solid ${t[5]}55"></i></div></div><footer>${t[0]}<span class="${t[6]?'':'inc'}">${t[1]}</span></footer></div>`).join('');
 
 const faqs=[
  ['Compatibility — which games does it work with?','FlyPilot works with Windows PC games that run in a window or borderless window, one or many at the same time. It reads health / mana bars, colours, numbers and icons from the screen and presses your keys — so you can adapt it to a game with the live area editor and your own keys and colours. Tab targeting or screen scanning, one or two monitors, any resolution.'],
