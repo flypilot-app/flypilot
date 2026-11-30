@@ -32,7 +32,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <img src="media/sec_how.jpg" alt="Ready for take-off in minutes" width="100%">
 
-<img src="media/sec_themes.jpg" alt="Your cockpit, your style" width="100%">
+<img src="media/sec_themes.jpg" alt="Gold theme included — extra theme packs as add-ons" width="100%">
 
 <a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing.jpg" alt="Rise above the grind — €24.99" width="100%"></a>
 
