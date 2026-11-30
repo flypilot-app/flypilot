@@ -1,0 +1,43 @@
+# FlyPilot fiyat zamanlayıcısı: kampanya kodlarını zamanında açar / kapatır (PC kapalıyken de), README rozetini günceller.
+# Hata ve elle yapılacak işler GitHub Issue olarak açılır → e-posta. Gerekli secret: GUMROAD_ACCESS_TOKEN.
+name: Fiyat zamanlayıcısı
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [docs/pricing.json]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: pricing-scheduler
+  cancel-in-progress: false
+jobs:
+  run:
+    # depo Private iken zamanlı çalışma atlanır (atlanan iş dakika harcamaz); public olunca kendiliğinden başlar.
+    # Elle çalıştırma (Run workflow) ve pricing.json yayını her zaman çalışır.
+    if: github.event_name != 'schedule' || github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kodlar ve rozet
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/pricing-scheduler.mjs run
+      - name: status.json kaydet
+        run: |
+          if git diff --quiet -- docs/status.json && ! git ls-files --others --exclude-standard docs/status.json | grep -q .; then
+            echo "değişiklik yok"; exit 0
+          fi
+          git config user.name "flypilot-bot"
+          git config user.email "flypilot-bot@users.noreply.github.com"
+          git add docs/status.json
+          git commit -m "Zamanlayıcı: durum güncellendi"
+          git pull --rebase --autostash && git push
