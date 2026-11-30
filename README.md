@@ -9,7 +9,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <br>
 
-<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="https://img.shields.io/badge/GET_FLYPILOT-%E2%82%AC20-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Get FlyPilot — €20"></a>&nbsp;
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="https://img.shields.io/badge/GET_FLYPILOT-%E2%82%AC24.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Get FlyPilot — €24.99"></a>&nbsp;
 <a href="https://www.youtube.com/@flypilotapp"><img src="https://img.shields.io/badge/WATCH_THE_TEASER-YouTube-E9C46A?style=for-the-badge&logo=youtube&logoColor=E9C46A&labelColor=0F1612" alt="Watch the teaser"></a>&nbsp;
 <a href="https://flypilot-app.github.io/flypilot/"><img src="https://img.shields.io/badge/WEBSITE-flypilot-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Website"></a>
 
@@ -34,7 +34,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <img src="media/sec_themes.jpg" alt="Your cockpit, your style" width="100%">
 
-<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing.jpg" alt="Rise above the grind — €20" width="100%"></a>
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing.jpg" alt="Rise above the grind — €24.99" width="100%"></a>
 
 <br>
 
