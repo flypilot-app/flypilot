@@ -4,8 +4,8 @@
 
 <br>
 
-<b>Multi-client automation for Windows.</b><br>
-Run every game window from one elegant Hub — heal, buff, potions, targeting and more.
+<b>Multi-window toolkit for PC games.</b><br>
+Run every game window from one elegant Hub — shared hotkeys, cooldown overlays, screen-reading helpers and per-window profiles.
 
 <br>
 
