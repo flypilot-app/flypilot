@@ -1,7 +1,11 @@
 {
-  "generated_utc": "2026-11-30T19:00:00Z",
-  "heartbeat_utc": "2026-11-30T19:00:00Z",
-  "badge": { "label": "GET FLYPILOT", "message": "€24.99", "color": "E9C46A" },
+  "generated_utc": "2026-12-05T08:47:31Z",
+  "heartbeat_utc": "2026-12-05T08:47:31Z",
+  "badge": {
+    "label": "GET FLYPILOT",
+    "message": "€24.99",
+    "color": "E9C46A"
+  },
   "codes": [],
   "price_check": [],
   "errors": []
