@@ -20,7 +20,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 <img src="https://img.shields.io/badge/Language-EN_%7C_TR-1C211D?style=flat-square&labelColor=0F1612" alt="EN | TR">
 <img src="https://img.shields.io/badge/License-1_PC-1C211D?style=flat-square&labelColor=0F1612" alt="1 PC per license">
 <br>
-<a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25"><img src="https://img.shields.io/badge/VirusTotal-program_0%2F68_·_v1.1.1-1C211D?style=flat-square&labelColor=0F1612&logo=virustotal&logoColor=E9C46A" alt="VirusTotal: FlyPilot program 0/68"></a>
+<a href="https://www.virustotal.com/gui/file/437d44264fc420c3518cc2e4519b270c26265f1b3df518c0f05d8d6fd4689356"><img src="https://img.shields.io/badge/VirusTotal-main_library_0%2F69_·_v1.1.2-1C211D?style=flat-square&labelColor=0F1612&logo=virustotal&logoColor=E9C46A" alt="VirusTotal: FlyPilot main library 0/69"></a>
 
 </div>
 
@@ -52,7 +52,7 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>Every release is scanned on VirusTotal. The FlyPilot program (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/2e93dce88e5c6795640d3c91ca71588477aa44199d4468f1db51683bd61b3f25">0/68</a>) and its main library (<a href="https://www.virustotal.com/gui/file/b97132ff7c61895c501bb9264e88c5ccef802576591af0f7cb7a78c4513278cd">FlyPilot.dll</a>) are clean. The small launcher that starts the program and installs updates is flagged by 3 machine-learning scanners out of 67 (<a href="https://www.virustotal.com/gui/file/8743b07ff2f31f8776d2c36b4a59494c2f126cd29034d2fb22c4bb6d1bbbf223">report</a>) — a common false positive for new, unsigned programs. No signature-based antivirus (including Microsoft Defender) detects anything.<br>SHA-256 of <code>FlyPilot_1.1.1.zip</code>: <code>6a7394f35676d8469a4f41c913d7c7e7b19acc25aa94c7decf08f4e48c452109</code>
+<br>Every release is scanned on VirusTotal. The main library that holds all of FlyPilot's code (<code>App\FlyPilot.dll</code>, <a href="https://www.virustotal.com/gui/file/437d44264fc420c3518cc2e4519b270c26265f1b3df518c0f05d8d6fd4689356">0/69</a>) is clean. The small program starter (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/63aab4225082893f7c319e9f15e4df4892321dfabba4a172d61493b9d8fdbd58">1/69</a>) and the launcher that installs updates (<a href="https://www.virustotal.com/gui/file/494bda2da3df90e43d1b919b980c04ebe572f2ada39f3fd769d9695f6b20a98e">3/69</a>) are flagged only by a few lesser-known or machine-learning scanners — a common false positive for new, unsigned programs. Microsoft Defender and the other major antivirus engines detect nothing. Download zip: <a href="https://www.virustotal.com/gui/file/6b773784cb9faa6c9177b2507e87ff215fba6d1b4bc0db3a1a2d3d26b848fc22">1/44</a>.<br>SHA-256 of <code>FlyPilot_1.1.2.zip</code>: <code>6b773784cb9faa6c9177b2507e87ff215fba6d1b4bc0db3a1a2d3d26b848fc22</code>
 </details>
 
 <details>
