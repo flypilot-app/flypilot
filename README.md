@@ -30,6 +30,8 @@ Run every game window from one elegant Hub — heal, buff, potions, targeting an
 
 <img src="media/sec_features.jpg" alt="Features — Nothing missed. Nothing wasted." width="100%">
 
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_full.jpg" alt="Full version — The whole cockpit is yours. 28 highlights: multi-window, Hub, AUTO farm, heal, buff, potions, UI editor, rules, statistics, market and more." width="100%"></a>
+
 <img src="media/sec_how.jpg" alt="Ready for take-off in minutes" width="100%">
 
 <img src="media/sec_themes.jpg" alt="Your cockpit, your style" width="100%">
