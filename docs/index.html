@@ -258,7 +258,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     </div>
     <h1 class="mark gold">FLYPILOT</h1>
     <div class="slogan">One pilot. Every client.</div>
-    <p class="lead">Multi-client automation for Windows. Run every game window from one elegant Hub — heal, buff, potions, targeting and more, while you play the one that matters.</p>
+    <p class="lead">A multi-window toolkit for Windows. Manage every game or app window from one elegant Hub — shared hotkeys, cooldown overlays, screen-reading helpers and alerts, while you work or play in the one that matters.</p>
     <div class="cta">
       <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy><svg class="ico"><use href="#i-bag"/></svg>Get FlyPilot — <span data-fp-price>€24.99</span></a>
       <a class="btn btn-ghost" href="https://www.youtube.com/@flypilotapp"><svg class="ico"><use href="#i-play"/></svg>Watch the teaser</a>
@@ -277,10 +277,10 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="reveal">
       <div class="kick">The Hub</div>
       <h2 style="margin-top:14px">Six windows.<br><span class="gold">One mind.</span></h2>
-      <p class="lead" style="margin-top:18px">Every module, every client and every status in one floating panel that stays out of your way — opaque when you need it, faded when you don't.</p>
+      <p class="lead" style="margin-top:18px">Every module, every window and every status in one floating panel that stays out of your way — opaque when you need it, faded when you don't.</p>
       <ul>
         <li><svg class="ico"><use href="#i-check"/></svg><span>One button starts or stops everything — with a separate emergency stop.</span></li>
-        <li><svg class="ico"><use href="#i-check"/></svg><span>Live HP / MP bars for each character, kill counter and session timer.</span></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><span>Live status bars for each window, counters and a session timer.</span></li>
         <li><svg class="ico"><use href="#i-check"/></svg><span>Grid, compact strip or a single dot — pick the size that fits your screen.</span></li>
       </ul>
     </div>
@@ -310,7 +310,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="center reveal">
       <div class="kick">Features</div>
       <h2 style="margin-top:14px">Nothing missed.<br><span class="gold">Nothing wasted.</span></h2>
-      <p class="lead" style="margin-top:18px">Everything a multi-client player repeats a thousand times a day — handled precisely, on every window at once.</p>
+      <p class="lead" style="margin-top:18px">Everything you repeat a thousand times a day across several windows — handled precisely, on every window at once.</p>
     </div>
     <div class="grid3" id="feat"></div>
   </div>
@@ -321,7 +321,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="center reveal">
       <div class="kick">Full version</div>
       <h2 style="margin-top:14px">The whole cockpit<br><span class="gold">is yours.</span></h2>
-      <p class="lead" style="margin-top:18px">One pilot. Every client. One lifetime license hands you the entire fleet — every module, every tool.</p>
+      <p class="lead" style="margin-top:18px">One pilot. Every window. One lifetime license hands you the whole toolkit — every module, every tool.</p>
     </div>
     <div class="fv" id="fv"></div>
     <div class="center reveal fv-more">
@@ -346,7 +346,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     </div>
     <div class="steps">
       <div class="step reveal"><b class="gold">1</b><h3>Unzip &amp; launch</h3><p>No installer clutter. Open FlyPilot.exe, enter your license key and the first-run tour shows you around.</p></div>
-      <div class="step reveal"><b class="gold">2</b><h3>Map your clients</h3><p>FlyPilot finds your game windows. Mark bars, buffs and party slots right on top of the game — saved instantly.</p></div>
+      <div class="step reveal"><b class="gold">2</b><h3>Map your windows</h3><p>FlyPilot finds your windows. Mark bars, icons and slots right on top of them — saved instantly.</p></div>
       <div class="step reveal"><b class="gold">3</b><h3>Press Start</h3><p>Turn on the modules you want and let the Hub fly. Stop everything with one key, any time.</p></div>
     </div>
   </div>
@@ -417,13 +417,13 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
 {
 const ic=n=>`<svg><use href="#i-${n}"/></svg>`;
 const feats=[
- ['win','Multi-window control','Hover any client and your hotkeys and mouse act right there. Drive every window without alt-tabbing.'],
+ ['win','Multi-window control','Hover any window and your hotkeys and mouse act right there. Drive every window without alt-tabbing.'],
  ['hub','One Hub for everything','Start, stop and toggle every module from a floating panel — grid, strip or dot. Right-click for quick menus.'],
- ['heal','Heal, buff & potions','Party HP bars, per-character buff lists, buff timers and automatic potions on the right window at the right moment.'],
- ['target','Smart targeting','Tab targeting or screen scanning with a colour priority list and an adjustable priority circle around your character.'],
- ['area','Live area editor','Mark bars, buffs and party slots directly over the game. Works windowed or fullscreen, any resolution, one or two monitors.'],
+ ['heal','Status, timers & alerts','Status bars read from the screen, per-window timer lists and automatic key presses at your own thresholds, on the right window at the right moment.'],
+ ['target','Screen scanning & priority','Cycle with Tab or scan the screen, with a colour priority list and an adjustable priority circle.'],
+ ['area','Live area editor','Mark bars, icons and slots directly over the window. Works windowed or borderless, any resolution, one or two monitors.'],
  ['shield','Stuck & safety guard','Stuck detection with automatic recovery, an emergency stop key and alert sounds when something needs you.'],
- ['coin','Market price tracker','A price card next to your cursor with 30-day averages per server — import, export and grow your own database.'],
+ ['coin','Price tracker','A price card next to your cursor with 30-day averages per server — import, export and grow your own database.'],
  ['palette','Hotkeys, radial menu & themes','Combo hotkeys ready out of the box, a mouse ring and radial menu, and themes that reshape the whole interface.'],
  ['help','Built-in help & tour','A guided first-run tour and a searchable help page that jumps straight to the setting you are reading about.']];
 document.getElementById('feat').innerHTML=feats.map(f=>`<article class="card reveal"><div class="badge">${ic(f[0])}</div><h3>${f[1]}</h3><p>${f[2]}</p></article>`).join('');
