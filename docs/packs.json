@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updated": "2026-12-01T00:00:00Z",
+  "packs": [
+    {
+      "id": "lines",
+      "type": "theme",
+      "name": { "tr": "Lines", "en": "Lines" },
+      "description": {
+        "tr": "Kutusuz, ince çizgili oyun içi görünüm: Hub, şerit, nokta, ayar sayfaları ve ekrana yayılmış düzen.",
+        "en": "Box-free, thin-line in-game look: Hub, strip, dot, settings pages and the spread-on-screen layout."
+      },
+      "version": "1.0.0",
+      "price": "",
+      "url": "",
+      "preview": "packs/lines.jpg",
+      "productId": "flypilot-lines",
+      "minAppVersion": "1.1.1"
+    }
+  ]
+}
