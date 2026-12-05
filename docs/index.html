@@ -127,6 +127,19 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .card h3{font:600 18px var(--f-body);margin-bottom:8px}
 .card p{margin:0;color:var(--mute);font-size:15px}
 
+/* full version */
+.fullv{background:radial-gradient(50% 40% at 50% 0%,rgba(201,155,58,.12),transparent 70%),var(--bg2)}
+.fv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:52px;counter-reset:fv}
+.fv-i{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.fv-i b{font:400 22px/1.2 var(--f-mark);color:var(--gold-lo)}
+.fv-i h3{font:600 18px/1.35 var(--f-body);margin:0 0 6px}
+.fv-i h3 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fv-i p{margin:0;font-size:15px;color:var(--ink)}
+.fv-i p small{display:block;margin-top:4px;font-size:13.5px;color:var(--mute)}
+.fv-more{margin-top:44px}
+.fv-more p{font:600 clamp(22px,2.6vw,30px)/1.2 var(--f-title);letter-spacing:.04em;margin:0 0 26px}
+@media (max-width:760px){.fv{grid-template-columns:minmax(0,1fr)}}
+
 /* film */
 .film{padding:0;overflow:hidden}
 .film video{width:100%;height:clamp(320px,56vw,640px);object-fit:cover;opacity:.9}
@@ -223,7 +236,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
   <div class="announce" data-fp-announce hidden><a href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy></a></div>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="FlyPilot home"><img src="assets/wing.png" alt=""><b class="gold">FLYPILOT</b></a>
-    <div class="links"><a href="#hub">The Hub</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+    <div class="links"><a href="#hub">The Hub</a><a href="#features">Features</a><a href="#full">Full version</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
     <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy>Get FlyPilot</a>
   </div>
 </nav>
@@ -293,6 +306,21 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
       <p class="lead" style="margin-top:18px">Everything a multi-client player repeats a thousand times a day — handled precisely, on every window at once.</p>
     </div>
     <div class="grid3" id="feat"></div>
+  </div>
+</section>
+
+<section class="band fullv" id="full">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="kick">Full version</div>
+      <h2 style="margin-top:14px">The whole cockpit<br><span class="gold">is yours.</span></h2>
+      <p class="lead" style="margin-top:18px">One pilot. Every client. One lifetime license hands you the entire fleet — every module, every tool.</p>
+    </div>
+    <div class="fv" id="fv"></div>
+    <div class="center reveal fv-more">
+      <p class="gold">…and much more awaits you.</p>
+      <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy><svg class="ico"><use href="#i-bag"/></svg>Get the full version</a>
+    </div>
   </div>
 </section>
 
@@ -391,6 +419,37 @@ const feats=[
  ['palette','Hotkeys, radial menu & themes','Combo hotkeys ready out of the box, a mouse ring and radial menu, and themes that reshape the whole interface.'],
  ['help','Built-in help & tour','A guided first-run tour and a searchable help page that jumps straight to the setting you are reading about.']];
 document.getElementById('feat').innerHTML=feats.map(f=>`<article class="card reveal"><div class="badge">${ic(f[0])}</div><h3>${f[1]}</h3><p>${f[2]}</p></article>`).join('');
+
+const fv=[
+ ['Your screen, your layout','Multi-window, multi-character, ready-made layout templates, automatic window detection.','Work on the other windows never interrupts your play.'],
+ ['The whole fleet, one panel','The Hub, start / stop together, module hotkeys, EMERGENCY STOP.','One click and everyone starts — or stops.'],
+ ['Goodbye, Alt-Tab','Hotkeys for the window under your cursor, multi-window preview, skill bar copies.','Focus stays put, pace stays high.'],
+ ['Engage autopilot, forget the grind','AUTO farm, Tab targeting, mob colours, priority circle, Stay in place.','Level up without sitting there.'],
+ ['Your combos, your rhythm','Combo recording, skill timings, priority key.','Play it once — it repeats flawlessly.'],
+ ['No getting stuck, no wasted time','Stuck recovery, stun and wasted-click detection.','A long farm never ends over a small hiccup.'],
+ ['Your healer never sleeps','Heal circles, smart heal, party heal, resurrection.','The right player healed at the right moment — the fallen rise again.'],
+ ['Leader in front, wings behind','Support characters, follow the leader, Together lists.','Your party moves as one.'],
+ ['One key, fully buffed','Buff round, buff tracking, easy buff setup.','Buffs are renewed before they expire.'],
+ ['The tank never runs dry','Automatic potions, per-window thresholds, potion guard, potion counter.','Potions never stop — and you are warned when they run low.'],
+ ['Redraw the game\'s interface','UI editor, exact-shape covers, your own images, live values, layers.','The info you need, right before your eyes.'],
+ ['Appears only when it matters','Conditional display, blinking, sound, notifications, ready-made alert sets.','Loud in danger, quiet when all is well.'],
+ ['No code, no limits','Rules, macro recording, rule sharing.','Build your own automation in a few clicks.'],
+ ['Know the moment it\'s ready','Cooldown bar, smart cooldown boxes, mouse ring, radial menu.','Skill timers always in the corner of your eye.'],
+ ['The whole party at a glance','Party frame, live view, wait bar.','Everyone\'s HP and status in one window.'],
+ ['Measure your gains, pick your spot','Session statistics, XP / hour, money / hour, farm tracker.','Don\'t guess which spot pays — know it.'],
+ ['The black box is always recording','Death reports, last 10 seconds, screenshot.','See why you died — and never repeat it.'],
+ ['A step ahead in the market','Market price card, shop scan, overnight research.','Never miss a bargain, never overpay.'],
+ ['Long farm, safe landing','Auto-close, stop after the fight, fly key.','Find your characters safe and sound in the morning.'],
+ ['Small helpers, big comfort','Map pins, auto message, screenshot and video capture.','Draw your route, post your ad, capture the moment.'],
+ ['Your cockpit, your style','Four themes, theme settings, add-on packs, pack showcase.','FlyPilot takes on your style.'],
+ ['Four steps to take-off','Setup wizard, area editor, dry-run mode.','Ready in minutes.'],
+ ['A flight plan for every character','Profiles, daily automatic backups, export / import.','Your settings are never lost.'],
+ ['Fits every screen, every game','Game templates, any resolution, one or two monitors.','Your layout keeps working when the screen changes.'],
+ ['Clean method, peace of mind','Screen reading and key presses only, signed packs.','It never touches game files or memory.'],
+ ['Every new feature, delivered','Free updates, no extra payment.','Your settings always stay with you.'],
+ ['You\'re never alone','English / Turkish help, quick tour, diagnostics package, email support.','Guidance wherever you get stuck.'],
+ ['Pay once, fly forever','Lifetime license, 14 days offline, license transfer.','No subscription, no surprises.']];
+document.getElementById('fv').innerHTML=fv.map((f,i)=>`<div class="fv-i reveal"><b>${String(i+1).padStart(2,'0')}</b><div><h3><span>${f[0]}…</span></h3><p>${f[1]}<small>${f[2]}</small></p></div></div>`).join('');
 
 const cls=[['Main',86,62],['Healer',100,74],['Support',71,90],['Alt',93,48]];
 document.getElementById('clients').innerHTML=cls.map(c=>`<div class="cl"><header>${c[0]}<span>● Online</span></header><div class="meter"><i class="hp" style="width:${c[1]}%"></i></div><div class="meter"><i class="mp" style="width:${c[2]}%"></i></div></div>`).join('');
