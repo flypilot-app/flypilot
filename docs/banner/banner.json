@@ -1,0 +1,45 @@
+{
+  "rotate": "sequence",
+  "interval": 20,
+  "items": [
+    {
+      "id": "trial-full-v1",
+      "enabled": true,
+      "show": "trial",
+      "kind": "own",
+      "image": "flypilot_full.gif",
+      "link": "license",
+      "seconds": 11,
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "text": {
+        "tr": "Satın al",
+        "en": "Buy now"
+      },
+      "subtext": {
+        "tr": "Tüm özellikler elinin altında",
+        "en": "Every feature at your fingertips"
+      },
+      "note": "Trial main banner (11 s animation)"
+    },
+    {
+      "id": "trial-full-readable-v1",
+      "enabled": true,
+      "slot": "menu",
+      "show": "trial",
+      "kind": "own",
+      "image": "flypilot_full_okunakli.png",
+      "link": "license",
+      "seconds": 9,
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "text": {
+        "tr": "Satın al",
+        "en": "Buy now"
+      },
+      "note": "Readable banner, rotates with the animated GIF"
+    }
+  ]
+}
