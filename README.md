@@ -10,7 +10,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 <br>
 
 <a href="https://flypilot4.gumroad.com/l/flypilot"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fflypilot-app.github.io%2Fflypilot%2Fstatus.json&query=%24.badge.message&label=GET%20FLYPILOT&color=E9C46A&style=for-the-badge&labelColor=0F1612&cacheSeconds=900" alt="Get FlyPilot"></a>&nbsp;
-<a href="https://www.youtube.com/@flypilotapp"><img src="https://img.shields.io/badge/WATCH_THE_TEASER-YouTube-E9C46A?style=for-the-badge&logo=youtube&logoColor=E9C46A&labelColor=0F1612" alt="Watch the teaser"></a>&nbsp;
+<a href="https://www.youtube.com/watch?v=tdUbzwrtsPw"><img src="https://img.shields.io/badge/WATCH_THE_TEASER-YouTube-E9C46A?style=for-the-badge&logo=youtube&logoColor=E9C46A&labelColor=0F1612" alt="Watch the teaser"></a>&nbsp;
 <a href="https://flypilot-app.github.io/flypilot/"><img src="https://img.shields.io/badge/WEBSITE-flypilot-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Website"></a>
 
 <br>
@@ -20,7 +20,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 <img src="https://img.shields.io/badge/Language-EN_%7C_TR-1C211D?style=flat-square&labelColor=0F1612" alt="EN | TR">
 <img src="https://img.shields.io/badge/License-1_PC-1C211D?style=flat-square&labelColor=0F1612" alt="1 PC per license">
 <br>
-<a href="https://www.virustotal.com/gui/file/437d44264fc420c3518cc2e4519b270c26265f1b3df518c0f05d8d6fd4689356"><img src="https://img.shields.io/badge/VirusTotal-main_library_0%2F69_·_v1.1.2-1C211D?style=flat-square&labelColor=0F1612&logo=virustotal&logoColor=E9C46A" alt="VirusTotal: FlyPilot main library 0/69"></a>
+<a href="https://www.virustotal.com/gui/file/9ae225cd2658170c1631ed0ae630c1be3f1a9f6a6093efaf4f303e9d4c76202a"><img src="https://img.shields.io/badge/VirusTotal-main_library_0%2F69_·_v1.1.2-1C211D?style=flat-square&labelColor=0F1612&logo=virustotal&logoColor=E9C46A" alt="VirusTotal: FlyPilot main library 0/69"></a>
 
 </div>
 
@@ -94,7 +94,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>Every release is scanned on VirusTotal. The main library that holds all of FlyPilot's code (<code>App\FlyPilot.dll</code>, <a href="https://www.virustotal.com/gui/file/437d44264fc420c3518cc2e4519b270c26265f1b3df518c0f05d8d6fd4689356">0/69</a>) is clean. The small program starter (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/63aab4225082893f7c319e9f15e4df4892321dfabba4a172d61493b9d8fdbd58">1/69</a>) and the launcher that installs updates (<a href="https://www.virustotal.com/gui/file/494bda2da3df90e43d1b919b980c04ebe572f2ada39f3fd769d9695f6b20a98e">3/69</a>) are flagged only by a few lesser-known or machine-learning scanners — a common false positive for new, unsigned programs. Microsoft Defender and the other major antivirus engines detect nothing. Download zip: <a href="https://www.virustotal.com/gui/file/6b773784cb9faa6c9177b2507e87ff215fba6d1b4bc0db3a1a2d3d26b848fc22">1/44</a>.<br>SHA-256 of <code>FlyPilot_1.1.2.zip</code>: <code>6b773784cb9faa6c9177b2507e87ff215fba6d1b4bc0db3a1a2d3d26b848fc22</code>
+<br>Every release is scanned on VirusTotal. The main library that holds all of FlyPilot's code (<code>App\FlyPilot.dll</code>, <a href="https://www.virustotal.com/gui/file/9ae225cd2658170c1631ed0ae630c1be3f1a9f6a6093efaf4f303e9d4c76202a">0/69</a>) and the small program starter (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/6a8c4bed6f1bae80151f156709b69af2964a68aed47629c5bb67c2f5a52dd678">0/69</a>) are clean. The launcher that installs updates (<a href="https://www.virustotal.com/gui/file/73c597556e5e08d8ff3348261bba670efce30ca3d97988853d59b91b83c4ecef">2/68</a>) is flagged only by a few lesser-known or machine-learning scanners — a common false positive for new, unsigned programs. Microsoft Defender and the other major antivirus engines detect nothing. Download zip: <a href="https://www.virustotal.com/gui/file/67063d44be687f6611b80c081f607b6b97e196926c1e9ef8d152143f93eedf98">0/56</a>.<br>SHA-256 of <code>FlyPilot_1.1.2.zip</code>: <code>67063d44be687f6611b80c081f607b6b97e196926c1e9ef8d152143f93eedf98</code>
 </details>
 
 <details>
