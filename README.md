@@ -4,7 +4,7 @@
 
 <br>
 
-<b>Multi-window toolkit for PC games.</b><br>
+<b>Multi-window toolkit for PC games — now with an AI assistant and expandable packs.</b><br>
 Run every game window from one elegant Hub — shared hotkeys, cooldown overlays, screen-reading helpers and per-window profiles.
 
 <br>
@@ -32,6 +32,46 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_full.jpg" alt="Full version — The whole cockpit is yours. 28 highlights: multi-window, Hub, AUTO farm, heal, buff, potions, UI editor, rules, statistics, market and more." width="100%"></a>
 
+<img src="media/launch_eco.jpg" alt="One cockpit, three ways to fly higher: FlyPilot, FlyPilot/COpilot AI assistant, expandable packs" width="100%">
+
+<h2 align="center">FlyPilot/COpilot — the AI assistant that knows FlyPilot</h2>
+
+<a href="https://flypilot4.gumroad.com/l/thbeo"><img src="media/launch_core-cover.jpg" alt="FlyPilot/COpilot — Ask. It does." width="100%"></a>
+
+<img src="media/launch_copilot-hello.jpg" alt="Hello, I am FlyPilot's helper assistant. How can I help you?" width="100%">
+
+<img src="media/launch_copilot-teach.jpg" alt="Teach it your own commands" width="100%">
+
+<img src="media/launch_copilot-voice.jpg" alt="Voice mode: the bottom of your screen glows red while it listens" width="100%">
+
+<img src="media/launch_copilot-small.jpg" alt="Small window over your game, or a dot in the corner" width="100%">
+
+<div align="center">
+
+<b>Helper</b> · <b>Checker</b> · <b>Trainer</b> — works offline on your PC. Three ways to get it:<br>
+<a href="https://flypilot4.gumroad.com/l/thbeo"><img src="https://img.shields.io/badge/CORE-€14.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Core"></a>&nbsp;
+<a href="https://flypilot4.gumroad.com/l/yzdco"><img src="https://img.shields.io/badge/TRAINING_SET-€9.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Training Set"></a>&nbsp;
+<a href="https://flypilot4.gumroad.com/l/azcott"><img src="https://img.shields.io/badge/COMPLETE-€19.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Complete"></a>
+
+<sub>Training Set = training data only (2,600+ ready-made trained answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete = Core + Training Set with one key (€19.99 instead of €24.98, you save €4.99). System requirements: FlyPilot, Windows 10 (1903+) / 11 64-bit; <b>internet needed on first start</b> — the AI platform (Ollama) and the models are downloaded and set up automatically (about 11 GB); about 16 GB free disk space; 16 GB RAM recommended (8–16 GB: one smaller model). Works offline afterwards.</sub>
+
+</div>
+
+<br>
+
+<h2 align="center">Expandable packs — start with Lines (€8.99)</h2>
+
+<a href="https://flypilot4.gumroad.com/l/iotqae"><img src="media/launch_lines-cover.jpg" alt="Lines — Less box. More game." width="100%"></a>
+
+<img src="media/launch_lines-spread.jpg" alt="Lines spread across your screen" width="100%">
+
+<img src="media/launch_lines-modes.jpg" alt="Lines strip and dot" width="100%">
+
+<img src="media/launch_packs.jpg" alt="Make it yours: add packs. More packs on the way." width="100%">
+
+<div align="center"><sub>Lines needs FlyPilot 1.1.1+ with a full licence (in the trial it installs but stays inactive). Install via Settings &gt; Packs &gt; Add pack…</sub></div>
+
+<br>
 <img src="media/sec_how.jpg" alt="Ready for take-off in minutes" width="100%">
 
 <img src="media/sec_themes.jpg" alt="Your cockpit, your style" width="100%">
@@ -70,6 +110,16 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 <details>
 <summary><b>How many computers can I use?</b></summary>
 <br>One license key works on one PC (lifetime, one-time payment). Changing PCs? Support resets your key. Refunds within 24 hours — see <a href="https://flypilot-app.github.io/flypilot/terms.html">Terms &amp; Refunds</a>.
+</details>
+
+<details>
+<summary><b>What is FlyPilot/COpilot? Do I need it?</b></summary>
+<br>Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot: it runs your commands (“heal on”, “give buffs”), explains why something did not fire, and teaches every setting. It runs on your own PC, needs no internet after the first setup and changes settings only with your approval. It is sold separately: <a href="https://flypilot4.gumroad.com/l/thbeo">Core</a> (the program, €14.99), <a href="https://flypilot4.gumroad.com/l/yzdco">Training Set</a> (2,600+ ready-made trained answers, needs Core, €9.99) or <a href="https://flypilot4.gumroad.com/l/azcott">Complete</a> (both, one key, €19.99, saves €4.99). On first start it downloads and sets up the AI platform (Ollama) and the models by itself (internet, about 11 GB download, about 16 GB free space); long answers take seconds to minutes depending on your PC.
+</details>
+
+<details>
+<summary><b>What are expandable packs?</b></summary>
+<br>Add-on packs change how FlyPilot looks and lays out. The first one is <a href="https://flypilot4.gumroad.com/l/iotqae">Lines</a> (€8.99; thin lines, no boxes; needs FlyPilot 1.1.1+ with a full licence, install via Settings &gt; Packs &gt; Add pack…). Packs are signed, install in one click and add to the version you already own; more are planned.
 </details>
 
 <details>
