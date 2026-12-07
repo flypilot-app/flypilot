@@ -1,8 +1,8 @@
 {
     "version":  "1.1.2",
     "url":  "https://github.com/flypilot-app/flypilot/releases/download/v1.1.2/FlyPilot_1.1.2.zip",
-    "sha256":  "67063d44be687f6611b80c081f607b6b97e196926c1e9ef8d152143f93eedf98",
-    "size":  84188258,
+    "sha256":  "aea3563154360806a1b8cdc60397cf8f90c43ceba43342a1c01902896c704aa9",
+    "size":  84188316,
     "notes":  {
                   "tr":  "Oyun pencereleri düzeni (Profiller): şablon seç, kutuya pencere ata, kaydet / geri yükle, profil yüklenince kendiliğinden. Yayılmış düzen: Araçlar kutusu kenarından boyutlanır; kutular gizlenip yalnız içerik kalabilir. UI editöründe koşullu görünüm (HP, hedef, pot, buff, AUTO, savaş, ölü). Çubuklar için tek tıkla bul 2. Lisans iptali, internetsiz sürenin sonu ve uygulanamayan güncelleme Durum › Uyarılar\u0027da kalıcı satır (neden + Düzelt + Nasıl düzeltirim?). Paket vitrini okunamazsa Yeniden dene. Tek kavram tek ad (Hub, Tab hedef, Lider / Takipçi, Destek karakteri, örtü, skill barı kopyası, Süreli durdur); yardım güncellendi.",
                   "en":  "Game window layout (Profiles): pick a template, assign windows to boxes, save / restore, automatic on profile load. Spread layout: the Tools box resizes from its edge; boxes can be hidden (content only). Conditional display for UI editor items (HP, target, pots, buff, AUTO, combat, dead). One-click find 2 for bars. A cancelled licence, the end of the offline period and an update that could not be applied stay in Status › Alerts (reason + Fix + How do I fix it?). Try again when the pack list cannot be read. One name per idea (Hub, Tab target, Leader / Follower, support character, cover, skill bar copy, timed stop); help updated."
