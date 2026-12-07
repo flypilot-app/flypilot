@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-11-30T19:00:00Z",
+  "updated_utc": "2026-12-07T16:17:01Z",
   "currency": "EUR",
   "main_channel": "gumroad",
   "channels": [
@@ -11,24 +11,72 @@
       "status": "active",
       "currency": "EUR",
       "store_url": "https://flypilot4.gumroad.com",
-      "caps": { "codes": "auto", "list_price": "manual", "sales": "auto", "license": "auto" },
+      "caps": {
+        "codes": "auto",
+        "list_price": "manual",
+        "sales": "auto",
+        "license": "auto"
+      },
       "products": {
-        "flypilot": { "url": "https://flypilot4.gumroad.com/l/flypilot", "ref": "pmHVwnqZ_rDJVdmJXts-FQ==" }
+        "flypilot": {
+          "url": "https://flypilot4.gumroad.com/l/flypilot",
+          "ref": "pmHVwnqZ_rDJVdmJXts-FQ=="
+        },
+        "lines": {
+          "url": "https://flypilot4.gumroad.com/l/iotqae",
+          "ref": "FjRAI3D6UWVYbXOwS7XPtQ=="
+        }
       }
     }
   ],
   "products": [
-    { "id": "flypilot", "name": { "en": "FlyPilot license", "tr": "FlyPilot lisansı" }, "list_price": 24.99, "main": true }
+    {
+      "id": "flypilot",
+      "name": {
+        "en": "FlyPilot license",
+        "tr": "FlyPilot lisansı"
+      },
+      "list_price": 24.99,
+      "main": true
+    },
+    {
+      "id": "lines",
+      "name": {
+        "tr": "Lines",
+        "en": "Lines"
+      },
+      "list_price": 8.99,
+      "main": false
+    }
   ],
   "campaigns": [],
   "recurring": [],
   "banner": {
     "enabled": true,
-    "title": { "en": "{name} SALE", "tr": "{name} İNDİRİMİ" },
-    "button": { "en": "BUY NOW", "tr": "HEMEN AL" }
+    "title": {
+      "en": "{name} SALE",
+      "tr": "{name} İNDİRİMİ"
+    },
+    "button": {
+      "en": "BUY NOW",
+      "tr": "HEMEN AL"
+    }
   },
   "price_history": [
-    { "product": "flypilot", "price": 24.99, "from_utc": "2026-11-01T00:00:00Z" }
+    {
+      "product": "flypilot",
+      "price": 24.99,
+      "from_utc": "2026-11-01T00:00:00Z"
+    },
+    {
+      "product": "lines",
+      "price": 8.99,
+      "from_utc": "2026-12-07T16:17:01Z"
+    }
   ],
-  "badge": { "label": "GET FLYPILOT", "message": "€24.99", "color": "E9C46A" }
+  "badge": {
+    "label": "GET FLYPILOT",
+    "message": "€24.99",
+    "color": "E9C46A"
+  }
 }
