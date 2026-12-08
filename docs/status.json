@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T03:10:25Z",
+  "generated_utc": "2026-12-08T06:14:21Z",
   "heartbeat_utc": "2026-12-08T03:10:25Z",
   "badge": {
     "label": "GET FLYPILOT",
@@ -14,7 +14,15 @@
       "expected": 24.99,
       "actual": 24.99,
       "ok": true,
-      "checked_utc": "2026-12-07T06:32:45Z"
+      "checked_utc": "2026-12-08T06:14:21Z"
+    },
+    {
+      "channel": "gumroad",
+      "product": "lines",
+      "expected": 8.99,
+      "actual": 8.99,
+      "ok": true,
+      "checked_utc": "2026-12-08T06:14:21Z"
     }
   ],
   "errors": []
