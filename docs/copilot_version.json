@@ -1,0 +1,8 @@
+{
+  "version": "1.3.1",
+  "url": "https://app.gumroad.com/library",
+  "notes": {
+    "tr": "COpilot artık yeni sürüm çıkınca kendisi haber veriyor (sohbette bildirim + Gumroad kütüphanesi bağlantısı). İngilizce sorulara İngilizce cevap veriyor. Arka plandaki kendi kendine sınav artık FlyPilot ya da yardım penceresi açmıyor.",
+    "en": "COpilot now tells you when a new version is out (a message in the chat with a link to your Gumroad library). Questions asked in English are answered in English. The background self-test no longer opens FlyPilot or help windows."
+  }
+}
