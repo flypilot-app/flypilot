@@ -104,7 +104,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>What do I need to run it?</b></summary>
-<br>Windows 10 (version 1903 or later) or Windows 11, 64-bit · no installation · very light on resources (about 2% CPU in our tests). Unzip, run <code>FlyPilot.exe</code> and enter your license key — nothing else to install.
+<br>Windows 10 (version 1903 or later) or Windows 11, 64-bit · no installation · very light on resources (about 2% CPU in our tests). Unzip, run <code>FlyPilot.exe</code> and enter your license key — nothing else to install. Optional: the Video record tool needs the free ffmpeg.exe (not included; put it next to FlyPilot.exe or pick it in Tools &gt; Video record) — everything else works without it.
 </details>
 
 <details>
