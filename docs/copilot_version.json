@@ -1,8 +1,14 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "COpilot artık yeni sürüm çıkınca kendisi haber veriyor (sohbette bildirim + Gumroad kütüphanesi bağlantısı). İngilizce sorulara İngilizce cevap veriyor. Arka plandaki kendi kendine sınav artık FlyPilot ya da yardım penceresi açmıyor.",
-    "en": "COpilot now tells you when a new version is out (a message in the chat with a link to your Gumroad library). Questions asked in English are answered in English. The background self-test no longer opens FlyPilot or help windows."
-  }
+    "tr": "COpilot artık kendini güncelleyebiliyor: yeni sürüm çıkınca sohbetteki \"⬇ Güncelle\" ile indirir, imzasını ve dosyalarını doğrular, yeniden açar (sohbetlerin, notların, ayarların, lisansın korunur). Cevaplar daha hızlı: model ısınık tutuluyor, bilgi cevapları kısa. Model yüklenirken çökme olursa COpilot yapay zekâ motorunu kendisi yeniden başlatıp dener. Veri dosyası ya da ayarlar bozulursa günlük yedekten kendiliğinden geri yüklenir. Sesli cevabı tek tıkla susturma düğmesi, × ile kapatırken onay. COpilot bir şeyi yapmadan \"yaptım\" derse uyarı çıkar; programa \"çalıştır\" satırı ekleyen değişiklikler önce onay ister. Eğitim seti imzalı geliyor; eğitim yokken uyarı ve set bağlantısı gösteriliyor. Lisans: en çok 2 bilgisayar; doğrulanamazsa 14 gün süre. Oyun bulguları: olmayan özellik için \"böyle bir özellik yok\" der, sesle izleme komutları daha iyi anlaşılır.",
+    "en": "COpilot can now update itself: when a new version is out, \"⬇ Update\" in the chat downloads it, verifies its signature and files, and reopens (your chats, notes, settings and license are kept). Faster answers: the model is kept warm and info answers are shorter. If loading the model crashes, COpilot restarts the AI engine by itself and tries again. If the data file or settings get damaged, they are restored automatically from the daily backup. A one-click mute button for voice answers, and a confirmation when closing with ×. If COpilot claims it did something without actually doing it, a warning is shown; changes that add a \"run\" line to a program ask first. The training set now comes signed; while untrained, a warning and a link to the set are shown. License: at most 2 computers; 14 days of grace if it cannot be verified. Game findings: it says \"there is no such feature\" for features that do not exist, and spoken watch commands are understood better."
+  },
+  "package": {
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.0/FlyPilot-COpilot_program_1.4.0.zip",
+    "sha256": "0478c0a2f71d8a155a8f66c6418306a1a60e5a5446f5fdc8b3f87222f0905fef",
+    "size": 70581207
+  },
+  "sig": "0GvIMxRFaMyHtXFRzKuShWDO1RVZZKl+KihlFM3YZFwajOLPpsIOqSMBXHXftQvgk3cMJKeKnjywyYZTy+vqHQ=="
 }
