@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.5/FlyPilot_1.1.5.zip",
-  "sha256": "e613fba0f3326c5d865ba35bc2487ed5a928178699983b0ac526a3e56a5ed830",
-  "size": 84228072,
+  "version": "1.1.6",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.6/FlyPilot_1.1.6.zip",
+  "sha256": "18cdbeeebdec3b770e83b6f1f00e625c84d88b832a057a8566079dda4a3ccb21",
+  "size": 84252972,
   "notes": {
-    "tr": "Başka ürünün anahtarı girilirse program tanır ve doğru anahtarı nerede bulacağını söyler. Kurulum testi iyileştirmeleri. Daha güvenli açılış: program çökerse destek paketini kendisi hazırlar ve yeniden açılır; Data klasörü yazılamıyorsa, zip içinden çalıştırılıyorsa ya da Windows / disk / ekran yetersizse ne yapılacağını söyler; oyun yönetici olarak açıksa ve uykudan dönüşte uyarır. İlk açılışta dil seçimi, pencereler tek tek sırayla açılır. Pot sayacı ekrandaki sayıyla kendiliğinden yeniden eşleşir; güçlü mobun canı okunamayınca uyarır; \"karakter kartı kapandı\" uyarısı kısa kayıplarda çıkmaz (süresi ayarlanabilir). Deneme sürümünde kilitli sekme açık görünmüyor. Güncellemeler imzalı; istersen tek tıkla önceki sürüme dönebilirsin.",
-    "en": "If a key for another product is entered, the program recognizes it and tells you where to find the right key. Install-test improvements. Safer start: if the program crashes it prepares the support package itself and reopens; it tells you what to do if the Data folder is not writable, if it is run from inside the zip, or if Windows / disk / screen is not enough; it warns when the game runs as administrator and after waking from sleep. Language choice on first start, windows open one at a time. The pot counter re-syncs with the number on screen by itself; a warning when the strong mob's HP cannot be read; the \"character card hidden\" warning no longer shows for short losses (delay is adjustable). Locked tabs no longer look open in the trial. Updates are signed; you can go back to the previous version with one click."
+    "tr": "Durum sayfasında tek cümlelik özet; uyarı geçmişi program kapansa da kalır; Hub'daki uyarıya basınca Durum'da vurgulanır, \"Düzelt\" ilgili listeyi açar. Yeni sürüm çıkınca Hub'da güncelleme rozeti. İlk açılış sırası: karşılama → lisans → kurulum sihirbazı. Yanlış \"buff yeniden verme engellendi\" uyarısı kalktı; partisiz oyunda buff düzeltmesi. Okunamayan alanda \"Renk yok\" kuralı tutmaz. Tanı paketiyle yardım e-postası taslağı açılır; takılma nedeni günlüğe yazılır. Denemede kilitli sekmelerde örnek görüntü.",
+    "en": "A one-sentence summary on the Status page; alert history is kept after closing; clicking an alert in the Hub highlights it on Status, \"Fix\" opens the related list. An update badge in the Hub when a new version is out. First-start order: welcome → license → setup wizard. The false \"buff recast blocked\" warning is gone; buff fix for playing without a party. A \"Color absent\" rule does not fire on an area that cannot be read. A help e-mail draft opens with the diagnostics package; the reason for a stall is logged. Sample screenshots on locked tabs in the trial."
   },
-  "sig": "f9zSYtxo/vEdZckLBmdJ9RSgrlaKwYtg1tGPFsitcXMhew4XB4gNNm18neZLdjOgXxDVWX+sKUwNPKOGzTo3sQ=="
+  "sig": "6759zXi8VTVTbThACk+f3iobOx21MCFVv4KWu1Cd0Q9AE7SCw6vD0G/KvHaOY7PJ/twYMkOyOOVDYxhXg694XQ=="
 }
