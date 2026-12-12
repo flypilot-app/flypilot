@@ -1,14 +1,14 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "Daha doğru cevaplar (bağımsız sınav TR %97, EN %98); FlyPilot kartlarında olmayan bir düğme / menü adı geçerse \"Emin değilim\" uyarısı. Geçmiş oturumlar sohbetten sorulur (\"son seansta kaç ölüm?\", \"dünkü oturumda kaç pot\"); oturum raporunda ölümlerin olası nedeni ve önceki oturuma göre karşılaştırma. Soru cümlesi komut çalıştırmaz; sesle yanlış duyulan komutta \"Şunu mu dedin?\" sorulur. Ana pencerede durum satırı (model, FlyPilot bağlantısı, sessiz kayıt, sürüm, lisans). Komutlar listesinde kullanım sayısı. Satış sürümü tek hızlı modelle çalışır (kurulum daha küçük). Nokta modunda sustur simgesi görünür, sağ tıkta \"Pencere moduna geç\". Lisans: bir anahtar tek bilgisayarda (önceden etkinleştirilmiş bilgisayarlar etkilenmez; bilgisayar değişiminde yardım e-postasıyla ücretsiz taşınır).",
-    "en": "More accurate answers (independent exam TR 97%, EN 98%); a \"Not sure\" note when an answer names a button / menu that is not in FlyPilot's cards. Ask about past sessions in chat (\"how many deaths last session?\", \"pots used yesterday\"); the session report shows the likely cause of each death and a comparison with the previous session. A question no longer runs a command; a misheard voice command asks \"Did you mean...?\". A status line in the main window (model, FlyPilot link, silent recording, version, license). Use counts in the Commands list. The sales version runs one fast model (smaller install). In dot mode the mute icon is visible, and right-click offers \"Switch to window mode\". License: one key works on one computer (computers already activated are not affected; moving to a new computer is free via the help e-mail)."
+    "tr": "Daha hızlı ve daha doğru cevaplar (bağımsız sınav TR %97,5, EN %99); bilgi sorularında kısa, önce cevap. Bir değeri sorunca artık yanlışlıkla arıza teşhisi verilmiyor. \"Yanlış\" dediğinde tek adımda öğrenir; sesle sık yanlış duyulan sözcükleri hatırlar. Kurulumu kendiliğinden denetler; geri alınabilen işi önce yapıp sonra söyler (\"geri al\" ile döner). Canlı uyarılar ve \"neden durdu?\" sorusuna FlyPilot'un durumundan cevap. Haftalık oturum raporu.",
+    "en": "Faster and more accurate answers (independent exam TR 97.5%, EN 99%); short, answer-first replies to information questions. Asking about a value no longer gets a fault diagnosis by mistake. Say \"Wrong\" and it learns in one step; it remembers words that voice input often mishears. It checks the setup on its own; undoable actions are done first and then reported (\"undo\" reverts them). Live warnings, and \"why did it stop?\" is answered from FlyPilot's state. Weekly session report."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.2/FlyPilot-COpilot_program_1.4.2.zip",
-    "sha256": "2d9d02be5d3c75dd2101bc1e186c204f40b0ee7d6cc65d436265ef54dc7e444e",
-    "size": 70626645
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.3/FlyPilot-COpilot_program_1.4.3.zip",
+    "sha256": "10aaec9ba66600cb4562bca8033c50624572a2a26f1f5ddf51624f17115383d0",
+    "size": 70717619
   },
-  "sig": "KQKdsKsIdkh1MZi+QeM6uBqJE03lStB5EqMSA1KfOX6DudHxiXDoR9Ew+fF+Nz5F/JQGHjC1HwBBhnMXdtP8VQ=="
+  "sig": "z/0sQN6neC0mtNGcVTJ2t5dbPfz9GWplMt0miFOlFKNsxLd33OrmqoUvY/Zpk7Jr0EIW1JQ8pQ1TUc67GomN2g=="
 }
