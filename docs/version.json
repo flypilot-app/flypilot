@@ -1,11 +1,11 @@
 {
-  "version": "1.1.6",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.6/FlyPilot_1.1.6.zip",
-  "sha256": "18cdbeeebdec3b770e83b6f1f00e625c84d88b832a057a8566079dda4a3ccb21",
-  "size": 84252972,
+  "version": "1.1.7",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.7/FlyPilot_1.1.7.zip",
+  "sha256": "78f57e01ac1459d222038b2d2c12fce1391689d4be5762b811d4f86b260dffcc",
+  "size": 84416143,
   "notes": {
-    "tr": "Durum sayfasında tek cümlelik özet; uyarı geçmişi program kapansa da kalır; Hub'daki uyarıya basınca Durum'da vurgulanır, \"Düzelt\" ilgili listeyi açar. Yeni sürüm çıkınca Hub'da güncelleme rozeti. İlk açılış sırası: karşılama → lisans → kurulum sihirbazı. Yanlış \"buff yeniden verme engellendi\" uyarısı kalktı; partisiz oyunda buff düzeltmesi. Okunamayan alanda \"Renk yok\" kuralı tutmaz. Tanı paketiyle yardım e-postası taslağı açılır; takılma nedeni günlüğe yazılır. Denemede kilitli sekmelerde örnek görüntü.",
-    "en": "A one-sentence summary on the Status page; alert history is kept after closing; clicking an alert in the Hub highlights it on Status, \"Fix\" opens the related list. An update badge in the Hub when a new version is out. First-start order: welcome → license → setup wizard. The false \"buff recast blocked\" warning is gone; buff fix for playing without a party. A \"Color absent\" rule does not fire on an area that cannot be read. A help e-mail draft opens with the diagnostics package; the reason for a stall is logged. Sample screenshots on locked tabs in the trial."
+    "tr": "Yeni tema paketleri için altyapı: Hub temaları fareyle açılan, iğnelenebilir, taşınıp 1× / 1,5× / 2× boyutlanabilen katmanlı Hub düzenini ve saydam pencere çerçevesini kullanabilir (ilk kullanan: Golden Wings paketi). Evet / Hayır düğmeleri tema paketlerinde aynı boyda; buff penceresinin en küçük boyutu temadan gelir. Mevcut temalar aynen kalır.",
+    "en": "Groundwork for new theme packs: Hub themes can use a layered Hub that opens on hover, can be pinned, moved and resized 1x / 1.5x / 2x, plus a see-through window frame (first user: the Golden Wings pack). Yes / No buttons are the same size in theme packs; the buff window minimum size comes from the theme. Existing themes are unchanged."
   },
-  "sig": "6759zXi8VTVTbThACk+f3iobOx21MCFVv4KWu1Cd0Q9AE7SCw6vD0G/KvHaOY7PJ/twYMkOyOOVDYxhXg694XQ=="
+  "sig": "k8dWiLTzMrtL0GFjA3p1R/FBkr8YjbvVsaaMM8PFKCXFQ8jbM536EFGaNP7NkCFJDs05sByciPYQqorCM1VAGg=="
 }
