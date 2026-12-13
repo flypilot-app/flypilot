@@ -71,6 +71,10 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <div align="center"><sub>Lines needs FlyPilot 1.1.1+ with a full licence (in the trial it installs but stays inactive). Install via Settings &gt; Packs &gt; Add pack…</sub></div>
 
+<h2 align="center">New: Golden Wings Premium UI Pack (€12.99)</h2>
+
+<div align="center"><a href="https://youtu.be/hrdrn8ZEj5o"><img src="docs/packs/goldenwings.jpg" alt="Golden Wings trailer" width="80%"></a><br><a href="https://flypilot4.gumroad.com/l/awect"><img src="https://img.shields.io/badge/GET_GOLDEN_WINGS-%E2%82%AC12.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Get Golden Wings"></a>&nbsp;<a href="https://youtu.be/hrdrn8ZEj5o"><img src="https://img.shields.io/badge/WATCH_THE_TRAILER-YouTube-E9C46A?style=for-the-badge&logo=youtube&logoColor=E9C46A&labelColor=0F1612" alt="Watch the trailer"></a></div>
+
 <br>
 <img src="media/sec_how.jpg" alt="Ready for take-off in minutes" width="100%">
 
