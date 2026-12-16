@@ -217,6 +217,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 @media (max-width:960px){.links{display:none}.deck-grid,.price{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.grid3,.steps{grid-template-columns:minmax(0,1fr)}.hub-body{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:repeat(2,minmax(0,1fr))}.brand b{display:none}.slogan{letter-spacing:.3em}}
+#nav .links a{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -246,7 +247,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
   <div class="announce" data-fp-announce hidden><a href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy></a></div>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="FlyPilot home"><img src="assets/wing.png" alt=""><b class="gold">FLYPILOT</b></a>
-    <div class="links"><a href="#hub">The Hub</a><a href="#features">Features</a><a href="#full">Full version</a><a href="#family">FlyPilot/COpilot &amp; Packs</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+    <div class="links"><a href="#mobile">Mobile</a><a href="#hub">The Hub</a><a href="#features">Features</a><a href="#full">Full version</a><a href="#family">FlyPilot/COpilot &amp; Packs</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
     <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy>Get FlyPilot</a>
   </div>
 </nav>
@@ -264,17 +265,28 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <p class="lead">A multi-window toolkit for PC games. Manage every game window from one elegant Hub — shared hotkeys, cooldown overlays, screen-reading helpers and alerts, while you play the one that matters.</p>
     <div class="cta">
       <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot" data-fp-buy><svg class="ico"><use href="#i-bag"/></svg>Get FlyPilot — <span data-fp-price>€24.99</span></a>
-      <a class="btn btn-ghost" href="https://github.com/flypilot-app/flypilot/releases/download/v1.1.4/FlyPilot_1.1.4.zip"><svg class="ico"><use href="#i-win"/></svg>Try free</a>
+      <a class="btn btn-ghost" href="https://github.com/flypilot-app/flypilot/releases/download/v1.1.8/FlyPilot_1.1.8.zip"><svg class="ico"><use href="#i-win"/></svg>Try free</a>
       <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=tdUbzwrtsPw"><svg class="ico"><use href="#i-play"/></svg>Watch the teaser</a>
     </div>
     <div class="trust">
-      <a class="ok" href="https://www.virustotal.com/gui/file/d83024cbfbe03e4ca290f7599f6d0ac0b480a73af9ba7dc5abdc9dfef147c17a" target="_blank" rel="noopener"><b>✓</b> VirusTotal: main library 0/69 · v1.1.4</a>
+      <a class="ok" href="https://www.virustotal.com/gui/file/aa592c1d8ed12b05d5682050186929f08933eaf3b6ddee3ba23a1a52edfae320" target="_blank" rel="noopener"><b>✓</b> VirusTotal: main library 0/69 · v1.1.8</a>
       <a href="#faq-safety">Launcher &amp; SmartScreen notes</a>
+      <span style="flex-basis:100%;display:block;font-size:12px;opacity:.75">The FlyPilot.exe launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware.</span>
     </div>
     <div class="chips"><span><i></i>Windows 10 &amp; 11</span><span><i></i>Built natively in C# / .NET</span><span><i></i>English &amp; Türkçe</span><span><i></i>1 PC per license</span></div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
 </header>
+
+<section class="band" id="mobile">
+  <div class="wrap" style="text-align:center">
+    <div class="kick">New &middot; Your hub in your pocket</div>
+    <h2 style="margin-top:14px">FlyPilot Mobile <span class="gold">is live.</span></h2>
+    <p class="lead" style="margin:18px auto 0;max-width:720px">Alerts on your phone, live view and touch, start your games, start and stop modules together, change settings on the go, red emergency stop. Android and iPhone, no app store. FlyPilot on your PC is required.</p>
+    <a href="mobile/" style="display:block;margin:26px auto 0;max-width:1100px"><picture><source media="(min-width:900px)" srcset="mobile/kahraman_genis.jpg"><img src="mobile/kahraman_dik.jpg" alt="FlyPilot Mobile on a phone" style="width:100%;border-radius:18px" loading="lazy"></picture></a>
+    <div class="cta" style="justify-content:center;margin-top:24px"><a class="btn btn-gold" href="mobile/">Discover FlyPilot Mobile</a></div>
+  </div>
+</section>
 
 <section class="band deck" id="hub">
   <div class="wrap deck-grid">
@@ -521,7 +533,7 @@ const faqs=[
  ['Compatibility — which games does it work with?','FlyPilot works with Windows PC games that run in a window or borderless window, one or many at the same time. It reads health / mana bars, colours, numbers and icons from the screen and presses your keys — so you can adapt it to a game with the live area editor and your own keys and colours. Tab targeting or screen scanning, one or two monitors, any resolution.'],
  ['What do I need to run it?','Windows 10 (version 1903 or later) or Windows 11, 64-bit · no installation · very light on resources (about 2% CPU in our tests). Unzip, run FlyPilot.exe and enter your license key — nothing else to install. Optional: the Video record tool needs the free ffmpeg.exe (not included; put it next to FlyPilot.exe or pick it in Tools > Video record) — everything else works without it.'],
  ['Windows says “Windows protected your PC”. What do I do?','FlyPilot is new and not code-signed, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.'],
- ['Is it safe? (VirusTotal)','Every release is scanned on VirusTotal. The main library that holds all of FlyPilot\'s code (App\\FlyPilot.dll, <a href="https://www.virustotal.com/gui/file/d83024cbfbe03e4ca290f7599f6d0ac0b480a73af9ba7dc5abdc9dfef147c17a" target="_blank" rel="noopener">0/69</a>) and the small program starter (App\\FlyPilot.exe, <a href="https://www.virustotal.com/gui/file/576a11af285e5c777faa7159d43310a467968db0aafa73b0ee67ef9fd6a96e59" target="_blank" rel="noopener">0/69</a>) are clean. The launcher that installs updates (<a href="https://www.virustotal.com/gui/file/ee7ae201b3c47e2c7e9229a164bfc9d6b92af792a12dcc4caa7f50fcbd05b040" target="_blank" rel="noopener">2/69</a>) is flagged only by a few lesser-known or machine-learning scanners — a common false positive for new, unsigned programs. Microsoft Defender and the other major antivirus engines detect nothing. Download zip: <a href="https://www.virustotal.com/gui/file/28bdfddb6882299f17907f081dfc81faa63b7fb2167a3a55442f3369dea1b957" target="_blank" rel="noopener">0/59</a>. SHA-256 of FlyPilot_1.1.4.zip: <code style="word-break:break-all">28bdfddb6882299f17907f081dfc81faa63b7fb2167a3a55442f3369dea1b957</code>'],
+ ['Is it safe? (VirusTotal)','Every release is scanned on VirusTotal. The main library that holds all of FlyPilot\'s code (App\\FlyPilot.dll, <a href="https://www.virustotal.com/gui/file/aa592c1d8ed12b05d5682050186929f08933eaf3b6ddee3ba23a1a52edfae320" target="_blank" rel="noopener">0/69</a>) and the small program starter (App\\FlyPilot.exe, <a href="https://www.virustotal.com/gui/file/37835e15f2111702a2737ae292dfc1997777dd1cc2c25ecff80e1847df0ecf66" target="_blank" rel="noopener">0/69</a>) are clean. The launcher that installs updates (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9" target="_blank" rel="noopener">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners — a common false positive for new, unsigned programs. Microsoft Defender and the other major antivirus engines detect nothing. Download zip: <a href="https://www.virustotal.com/gui/file/1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea" target="_blank" rel="noopener">0/62</a>. SHA-256 of FlyPilot_1.1.8.zip: <code style="word-break:break-all">1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea</code>'],
  ['How does it work — does it change game files?','No. FlyPilot reads what is on your screen and presses keys and mouse buttons for you, the same way you would. It never reads or changes game memory or files. Please check the rules of the game you play before using any automation.'],
  ['How many computers can I use?','One license key works on one PC (lifetime, one-time payment, free updates). Changing PCs or reinstalling Windows? Email support and we reset your key for free. Refunds within 24 hours — see <a href="terms.html">Terms &amp; Refunds</a>.'],
  ['What is FlyPilot/COpilot? Do I need it?','Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot and needs no internet after the first setup: Helper runs your commands, Checker finds the cause and fixes it with your OK, Trainer teaches every setting. Core is the program (€14.99). Training Set (€9.99) is training data only (2,600+ ready-made trained answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete (€19.99) is Core + Training Set with one key and saves €4.99 compared with buying both separately. System requirements: FlyPilot, Windows 10/11 64-bit; internet needed on first start, when the AI platform (Ollama) and the models are downloaded and set up automatically (about 11 GB); about 16 GB free disk space; 16 GB RAM recommended. Optional: voice typing needs the free whisper.cpp (whisper-cli.exe + a model file, not included; pick them once in COpilot Settings) — everything else works without it.'],

@@ -30,13 +30,13 @@
         "tr": "Altın kanatlı, taş çerçeveli görünüm: kanatlı Hub, şerit, nokta ve ayar sayfaları.",
         "en": "Golden winged, stone-framed look: winged Hub, strip, dot and settings pages."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "price": "€12.99",
       "url": "https://flypilot4.gumroad.com/l/awect",
       "preview": "packs/goldenwings.jpg",
       "productId": "64aVA4PzUuHVV6tMdgD60A==",
       "downloadUrl": "",
-      "minAppVersion": "1.1.7",
+      "minAppVersion": "1.1.8",
       "author": ""
     }
   ]

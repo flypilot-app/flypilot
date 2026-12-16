@@ -1,11 +1,11 @@
 {
-  "version": "1.1.7",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.7/FlyPilot_1.1.7.zip",
-  "sha256": "78f57e01ac1459d222038b2d2c12fce1391689d4be5762b811d4f86b260dffcc",
-  "size": 84416143,
+  "version": "1.1.8",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.8/FlyPilot_1.1.8.zip",
+  "sha256": "1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea",
+  "size": 84815378,
   "notes": {
-    "tr": "Yeni tema paketleri için altyapı: Hub temaları fareyle açılan, iğnelenebilir, taşınıp 1× / 1,5× / 2× boyutlanabilen katmanlı Hub düzenini ve saydam pencere çerçevesini kullanabilir (ilk kullanan: Golden Wings paketi). Evet / Hayır düğmeleri tema paketlerinde aynı boyda; buff penceresinin en küçük boyutu temadan gelir. Mevcut temalar aynen kalır.",
-    "en": "Groundwork for new theme packs: Hub themes can use a layered Hub that opens on hover, can be pinned, moved and resized 1x / 1.5x / 2x, plus a see-through window frame (first user: the Golden Wings pack). Yes / No buttons are the same size in theme packs; the buff window minimum size comes from the theme. Existing themes are unchanged."
+    "tr": "Yeni: FlyPilot Mobile. FlyPilot'u telefonundan izle, uyarı al, ayar değiştir, canlı görüntüyü aç, oyunlarını başlat (Hub › FlyPilot Mobile, QR kodu okut; Android ve iPhone, mağazadan indirme yok). Windows açılınca tepside başlayabilir. Altın logo ve Hub katman düzeltmeleri.",
+    "en": "New: FlyPilot Mobile. Watch FlyPilot from your phone, get alerts, change settings, open the live view and start your games (Hub › FlyPilot Mobile, scan the QR code; Android and iPhone, no app store). FlyPilot can start in the tray with Windows. Gold logo and Hub layering fixes."
   },
-  "sig": "k8dWiLTzMrtL0GFjA3p1R/FBkr8YjbvVsaaMM8PFKCXFQ8jbM536EFGaNP7NkCFJDs05sByciPYQqorCM1VAGg=="
+  "sig": "DiaagUDpatjhYssVh4lEqRcvU0A5Q95ZvGxpJxAiWHRlRofXVuNEO4lUvsA6Alw65/y7VOxZEW4dWdosLXaDqw=="
 }
