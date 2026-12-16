@@ -1,14 +1,14 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "Daha hızlı ve daha doğru cevaplar (bağımsız sınav TR %97,5, EN %99); bilgi sorularında kısa, önce cevap. Bir değeri sorunca artık yanlışlıkla arıza teşhisi verilmiyor. \"Yanlış\" dediğinde tek adımda öğrenir; sesle sık yanlış duyulan sözcükleri hatırlar. Kurulumu kendiliğinden denetler; geri alınabilen işi önce yapıp sonra söyler (\"geri al\" ile döner). Canlı uyarılar ve \"neden durdu?\" sorusuna FlyPilot'un durumundan cevap. Haftalık oturum raporu.",
-    "en": "Faster and more accurate answers (independent exam TR 97.5%, EN 99%); short, answer-first replies to information questions. Asking about a value no longer gets a fault diagnosis by mistake. Say \"Wrong\" and it learns in one step; it remembers words that voice input often mishears. It checks the setup on its own; undoable actions are done first and then reported (\"undo\" reverts them). Live warnings, and \"why did it stop?\" is answered from FlyPilot's state. Weekly session report."
+    "tr": "Telefondan da kullan: FlyPilot Mobile (FlyPilot 1.1.8 ve üstü) ile FlyPilot/COpilot'a telefonundan yaz, değişiklikleri onayla. Telefonla ilgili sorulara (bağlanma, bildirim, canlı görüntü) cevap verir. Geri bildirim düzeltmeleri ve iki İngilizce metin.",
+    "en": "Use it from your phone too: with FlyPilot Mobile (FlyPilot 1.1.8 or newer) message FlyPilot/COpilot from your phone and approve its changes. It now answers phone questions (pairing, notifications, live view). Feedback fixes and two English texts."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.3/FlyPilot-COpilot_program_1.4.3.zip",
-    "sha256": "10aaec9ba66600cb4562bca8033c50624572a2a26f1f5ddf51624f17115383d0",
-    "size": 70717619
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.4/FlyPilot-COpilot_program_1.4.4.zip",
+    "sha256": "6e55118fe4aba9518bce5c02ea04b329e676f9761c5cc4d4a86f548e04be6001",
+    "size": 70763247
   },
-  "sig": "z/0sQN6neC0mtNGcVTJ2t5dbPfz9GWplMt0miFOlFKNsxLd33OrmqoUvY/Zpk7Jr0EIW1JQ8pQ1TUc67GomN2g=="
+  "sig": "hnjUMHRw9KijMfKmZiNzCP0ZNdiMWBFq1hJmv36SVZvU+6h1iIlK29Ar+qroNCaK00quRiGzFMwCGNiBzhJOCQ=="
 }
