@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlyPilot Mobile is live — your hub, on your phone</title>
+<meta name="claude:search" content="Announcement page for FlyPilot Mobile, the phone remote for the FlyPilot PC program. A large headline beside a phone showing the FlyPilot Hub, followed by features, setup steps and safety checks. Gold on obsidian, English and Turkish.">
+<meta name="description" content="FlyPilot Mobile: watch your characters, get alerts and control your FlyPilot hub from your phone. Android and iPhone, no app store needed. Requires FlyPilot on your PC.">
+<link rel="canonical" href="https://flypilot-app.github.io/flypilot/mobile/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flypilot-app.github.io/flypilot/mobile/">
+<meta property="og:title" content="FlyPilot Mobile is live">
+<meta property="og:description" content="Your FlyPilot hub, on your phone.">
+<meta property="og:image" content="https://flypilot-app.github.io/flypilot/assets/og_image.jpg">
+<link rel="icon" href="../assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Racing+Sans+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070B08;--bg2:#0B110D;--card:#0F1612;--line:rgba(226,182,90,.18);--line2:rgba(226,182,90,.4);
+  --gold:#E9C46A;--hi:#F8E4A6;--ink:#EFE8D8;--mute:#A39C89;--on:#62DE8B;
+  --grad:linear-gradient(180deg,#FBEBB5 0%,#EBC56A 45%,#B98A33 70%,#F0CF7C 100%)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bg) repeating-radial-gradient(circle at 50% 420px,transparent 0 118px,rgba(233,196,106,.07) 119px 120px);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[lang=en] .tr,html[lang=tr] .en{display:none!important}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+em{font:italic 400 1.14em/1 'Instrument Serif',Georgia,serif;text-transform:none;letter-spacing:.01em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.gold{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+top,.top{display:block}
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;margin-right:auto}
+.brand img{width:34px}.brand b{font:400 20px 'Racing Sans One',Impact,sans-serif;letter-spacing:.04em}
+.lang{background:none;border:1px solid var(--line2);color:var(--hi);border-radius:999px;min-height:36px;padding:0 14px;font:600 13px Outfit,sans-serif;cursor:pointer}
+.hero{position:relative;max-width:1600px;margin:0 auto;text-align:center}
+.sahne{width:100%}
+.hero .metin{padding:0 20px 36px;margin-top:-28px;position:relative}
+.her{padding:30px 0 0;max-width:1600px;margin:0 auto;text-align:center}
+.slogan{font-size:clamp(30px,6.4vw,66px);margin:0;padding:0 16px 22px}
+.slogan>span>span{display:block;margin-top:4px}
+.slogan em{font-size:1.32em;line-height:1.15}
+.slogan::after{content:"";display:block;width:min(360px,60%);height:1px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.kick{font-weight:600;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font:700 clamp(44px,12vw,84px)/1.02 Outfit,system-ui,sans-serif;text-transform:uppercase;margin:14px 0 18px;text-wrap:balance}
+h1 em{display:block;font-size:1.25em;line-height:1.1}
+h1 .mark{display:block;font:400 clamp(50px,14vw,100px)/1.05 'Racing Sans One',Impact,sans-serif;letter-spacing:.03em;filter:drop-shadow(0 0 26px rgba(233,196,106,.35))}
+.lead{font-size:18px;color:var(--mute);max-width:520px;margin:0 auto}
+.req{display:inline-flex;align-items:center;gap:8px;margin-top:20px;border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--hi)}
+.req i{width:8px;height:8px;border-radius:50%;background:var(--on);flex:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn-gold{background:linear-gradient(180deg,#F6DE97,#D9AE50 60%,#B98A33);color:#1F1704;box-shadow:0 8px 30px rgba(233,196,106,.28)}
+.btn-ghost{border:1px solid var(--line2);color:var(--hi);background:rgba(233,196,106,.05)}
+.phone{position:relative;transform:rotateY(-16deg) rotateX(6deg) rotate(3deg);animation:gel .9s cubic-bezier(.2,.8,.2,1) both;width:min(310px,74vw);border-radius:46px;padding:11px;background:linear-gradient(150deg,#6b5526,#1b1a14 30%,#14130f 70%,#8a6d2c);box-shadow:-24px 36px 80px rgba(0,0,0,.65),0 0 90px rgba(233,196,106,.18)}
+.phone img{width:100%;border-radius:36px;border:1px solid #000}
+section{padding:64px 0}
+h2 .sub{display:block;color:var(--mute)}
+h2{font:600 clamp(27px,6.4vw,46px)/1.12 Outfit,system-ui,sans-serif;text-transform:uppercase;text-align:center;margin-bottom:30px;text-wrap:balance}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{font-size:17px;color:var(--hi);margin-bottom:6px}.card p{color:var(--mute);font-size:15px}
+.alt{background:rgba(11,17,13,.72)}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.steps li::before{content:counter(s);display:block;font:600 34px Outfit,system-ui,sans-serif;color:var(--gold)}
+.note{text-align:center;color:var(--mute);margin:22px auto 0;max-width:620px;font-size:15px}
+.safe{max-width:720px;margin:0 auto}
+.vt{list-style:none;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.vt li{display:flex;justify-content:space-between;gap:14px;padding:13px 18px;border-top:1px solid var(--line);font-size:15px}
+.vt li:first-child{border:0}.vt b,.vt a{color:var(--on);white-space:nowrap}
+.ms{margin-top:22px;text-align:center}.ms p{font-size:15px;margin-bottom:12px}
+.ms img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.ms blockquote{margin-top:10px;color:var(--mute);font-size:14px}
+.end{text-align:center;padding-bottom:80px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);font-size:13px;text-align:center}
+@media(min-width:900px){
+  .hero .metin{position:absolute;left:5%;top:50%;translate:0 -50%;width:40%;margin:0;padding:0;text-align:left}
+  .hero h1{font-size:clamp(40px,4.6vw,72px)}
+  .hero h1 .mark{font-size:clamp(46px,5.4vw,86px)}
+  .hero h1 em{font-size:1.15em}
+  .hero .lead{margin:0;font-size:clamp(15px,1.3vw,18px)}
+  .hero .cta{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../assets/wing.png" alt=""><b class="gold" lang="en">FLYPILOT</b></a>
+  <button class="lang" type="button" id="lang"><span class="en">Türkçe</span><span class="tr">English</span></button>
+</div></div>
+
+<header class="hero">
+  <picture><source media="(min-width:900px)" srcset="kahraman_genis.jpg"><img class="sahne" src="kahraman_dik.jpg" alt="Phone showing the FlyPilot Hub in beams of golden light"></picture>
+  <div class="metin">
+  <div>
+    <div class="kick"><span class="en">New · Your hub in your pocket</span><span class="tr">Yeni · Hub’ın cebinde</span></div>
+    <h1><span class="mark gold" lang="en">FlyPilot Mobile</span><em class="en">is live</em><em class="tr">yayında</em></h1>
+    <p class="lead"><span class="en">Step away from the desk, not from your characters. Watch, get alerted and take control from your phone.</span><span class="tr">Masadan kalk, karakterlerinden kopma. Telefonundan izle, uyarı al, kontrolü eline al.</span></p>
+    <div class="req"><i></i><span class="en">FlyPilot on your PC is required</span><span class="tr">FlyPilot gereklidir</span></div>
+    <div class="cta">
+      <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot"><span class="en">Get FlyPilot</span><span class="tr">Satın al</span></a>
+      <a class="btn btn-ghost" href="https://github.com/flypilot-app/flypilot/releases/latest"><span class="en">Try it now</span><span class="tr">Şimdi dene</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="her">
+  <h2 class="slogan"><span class="en">Anywhere, anytime<span><em>control at your fingertips</em></span></span><span class="tr">Her yerde, her zaman<span><em>kontrol elinizin altında</em></span></span></h2>
+  <picture><source media="(min-width:900px)" srcset="baglanti_genis.jpg"><img class="sahne" src="baglanti_dik.jpg" alt="FlyPilot Mobile on a phone, linked by light to the laptop at home running two game windows and the FlyPilot Hub"></picture>
+</section>
+
+<section><div class="wrap">
+  <h2><span class="en">Everything that matters<span class="sub"><em>one tap</em> away</span></span><span class="tr">Önemli olan her şey<span class="sub"><em>bir dokunuş</em> uzakta</span></span></h2>
+  <div class="grid">
+    <div class="card"><h3><span class="en">Alerts on your phone</span><span class="tr">Uyarılar telefonunda</span></h3><p><span class="en">Character died, potions running low, game closed or disconnected: you hear about it.</span><span class="tr">Karakter öldü, pot azaldı, oyun kapandı ya da bağlantı koptu: haberin olur.</span></p></div>
+    <div class="card"><h3><span class="en">Live view and touch</span><span class="tr">Canlı görüntü ve dokunma</span></h3><p><span class="en">See the game window and, when you switch it on, tap on it from your phone.</span><span class="tr">Oyun penceresini gör; açarsan telefondan dokunup tıkla.</span></p></div>
+    <div class="card"><h3><span class="en">Start your games</span><span class="tr">Oyunları başlat</span></h3><p><span class="en">Open your saved game windows on the PC before you get home.</span><span class="tr">Eve varmadan bilgisayarındaki kayıtlı oyun pencerelerini aç.</span></p></div>
+    <div class="card"><h3><span class="en">Start and stop together</span><span class="tr">Birlikte başlat, durdur</span></h3><p><span class="en">Pick pot, heal, buff, attack and more, or a saved list, and tap the wing.</span><span class="tr">Pot, heal, buff, atak ya da kayıtlı bir liste seç, kanada dokun.</span></p></div>
+    <div class="card"><h3><span class="en">Change settings on the go</span><span class="tr">Ayarları yoldayken değiştir</span></h3><p><span class="en">Adjust potion, heal, buff and attack settings. They apply on the PC right away.</span><span class="tr">Pot, heal, buff ve atak ayarlarını değiştir; bilgisayarda hemen uygulanır.</span></p></div>
+    <div class="card"><h3><span class="en">Emergency stop</span><span class="tr">Acil durdurma</span></h3><p><span class="en">One red button at the top of the screen stops everything.</span><span class="tr">Ekranın üstündeki kırmızı düğme her şeyi durdurur.</span></p></div>
+    <div class="card"><h3><span class="en">Market and statistics</span><span class="tr">Pazar ve istatistik</span></h3><p><span class="en">Price book, price alerts, session reports and recordings.</span><span class="tr">Fiyat defteri, fiyat alarmı, seans raporları ve kayıtlar.</span></p></div>
+    <div class="card" style="border-color:rgba(157,108,255,.45)"><h3 style="color:#B794FF">FlyPilot/COpilot</h3><p><span class="en">Own FlyPilot/COpilot? Ask it from your phone and approve its changes.</span><span class="tr">FlyPilot/COpilot’un varsa telefonundan sor, değişikliklerini onayla.</span></p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2><span class="en">Connected<span class="sub">in <em>three steps</em></span></span><span class="tr">Üç adımda<span class="sub"><em>bağlan</em></span></span></h2>
+  <ol class="steps">
+    <li><span class="en">Update or install FlyPilot on your PC.</span><span class="tr">Bilgisayarındaki FlyPilot’u güncelle ya da kur.</span></li>
+    <li><span class="en">Open Hub › FlyPilot Mobile and scan the QR code with your phone.</span><span class="tr">Hub › FlyPilot Mobile sayfasını aç, QR kodu telefonunla okut.</span></li>
+    <li><span class="en">Add it to your home screen. It opens like any app.</span><span class="tr">Ana ekrana ekle. Uygulama gibi açılır.</span></li>
+  </ol>
+  <p class="note"><span class="en">Android and iPhone. No app store needed. Your PC must be on; FlyPilot can start in the tray with Windows.</span><span class="tr">Android ve iPhone. Mağazadan indirme yok. Bilgisayarın açık olmalı; FlyPilot Windows açılınca tepside başlayabilir.</span></p>
+</div></section>
+
+<section><div class="wrap safe">
+  <h2><span class="en">Checked<span class="sub">before you <em>download</em></span></span><span class="tr">İndirmeden önce<span class="sub"><em>denetlendi</em></span></span></h2>
+  <ul class="vt" id="vt">
+    <li><span><span class="en">Main library (VirusTotal, v1.1.8)</span><span class="tr">Ana kütüphane (VirusTotal, v1.1.8)</span></span><span><a href="https://www.virustotal.com/gui/file/aa592c1d8ed12b05d5682050186929f08933eaf3b6ddee3ba23a1a52edfae320" target="_blank" rel="noopener">0/69</a></span></li>
+    <li><span><span class="en">Program</span><span class="tr">Program</span></span><span><a href="https://www.virustotal.com/gui/file/37835e15f2111702a2737ae292dfc1997777dd1cc2c25ecff80e1847df0ecf66" target="_blank" rel="noopener">0/69</a></span></li>
+    <li><span><span class="en">Download zip</span><span class="tr">İndirme dosyası (zip)</span></span><span><a href="https://www.virustotal.com/gui/file/1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea" target="_blank" rel="noopener">0/62</a></span></li>
+    <li><span><span class="en">Launcher (machine-learning flags)</span><span class="tr">Başlatıcı (yapay zekâ tahmini uyarıları)</span></span><span><a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9" target="_blank" rel="noopener">3/69</a></span></li>
+  </ul>
+  <div class="ms">
+    <p><span class="en">The FlyPilot.exe launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware.</span><span class="tr">FlyPilot.exe başlatıcısı Microsoft Security Intelligence tarafından incelendi (Aralık 2026): zararlı değil.</span></p>
+    <img src="../assets/microsoft_sonuc_2026-12-16.png" alt="Microsoft analyst comment: not malware" width="1138" height="380">
+    <blockquote class="tr">Microsoft analist yorumu (çeviri): İnceleme sonucunda gönderilen dosyalar zararlı ya da istenmeyen yazılım olarak değerlendirilmedi. Antivirüs uyarısı kaldırıldı.</blockquote>
+  </div>
+</div></section>
+
+<section class="end alt"><div class="wrap">
+  <h2><span class="en">Take <span lang="en">FlyPilot</span><span class="sub"><em>with you</em></span></span><span class="tr"><span lang="en">FlyPilot</span>’u<span class="sub"><em>yanında götür</em></span></span></h2>
+  <div class="req"><i></i><span class="en">FlyPilot on your PC is required</span><span class="tr">FlyPilot gereklidir</span></div>
+  <div class="cta" style="justify-content:center">
+    <a class="btn btn-gold" href="https://flypilot4.gumroad.com/l/flypilot"><span class="en">Get FlyPilot</span><span class="tr">Satın al</span></a>
+    <a class="btn btn-ghost" href="https://github.com/flypilot-app/flypilot/releases/latest"><span class="en">Try it now</span><span class="tr">Şimdi dene</span></a>
+    <a class="btn btn-ghost" href="https://flypilot-mobile.flypilot-mobil-merkez.workers.dev/"><span class="en">Open the phone app</span><span class="tr">Telefon uygulamasını aç</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 FlyPilot · flypilot.support@gmail.com · <a href="../terms.html">Terms &amp; Refunds</a><br>
+<span class="en">FlyPilot is an independent tool, not affiliated with any game publisher.</span><span class="tr">FlyPilot bağımsız bir araçtır, hiçbir oyun yayıncısıyla bağlantısı yoktur.</span></div></footer>
+
+<script>
+(function(){
+  var h=document.documentElement;
+  var s=/[?&]lang=tr/.test(location.search)?'tr':null;
+  if(!s){try{s=localStorage.getItem('fp-lang2')}catch(e){}}
+  function uygula(d){
+    h.lang=d;
+    document.querySelectorAll('.sahne,.hero source,.her source').forEach(function(el){
+      var at=el.tagName==='SOURCE'?'srcset':'src';
+      el.setAttribute(at,el.getAttribute(at).replace('_tr.jpg','.jpg').replace('.jpg',d==='tr'?'_tr.jpg':'.jpg'));
+    });
+  }
+  uygula(s==='tr'?'tr':'en');
+  document.getElementById('lang').addEventListener('click',function(){
+    var d=h.lang==='tr'?'en':'tr';uygula(d);try{localStorage.setItem('fp-lang2',d)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
