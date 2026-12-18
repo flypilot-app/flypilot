@@ -20,7 +20,6 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 <img src="https://img.shields.io/badge/Language-EN_%7C_TR-1C211D?style=flat-square&labelColor=0F1612" alt="EN | TR">
 <img src="https://img.shields.io/badge/License-1_PC-1C211D?style=flat-square&labelColor=0F1612" alt="1 PC per license">
 <br>
-<a href="https://www.virustotal.com/gui/file/aa592c1d8ed12b05d5682050186929f08933eaf3b6ddee3ba23a1a52edfae320"><img src="https://img.shields.io/badge/VirusTotal-main_library_0%2F69_·_v1.1.8-1C211D?style=flat-square&labelColor=0F1612&logo=virustotal&logoColor=E9C46A" alt="VirusTotal: FlyPilot main library 0/69"></a>
 
 </div>
 
@@ -46,7 +45,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <img src="media/sec_features.jpg" alt="Features — Nothing missed. Nothing wasted." width="100%">
 
-<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_full.jpg" alt="Full version — The whole cockpit is yours. 28 highlights: multi-window, Hub, AUTO farm, heal, buff, potions, UI editor, rules, statistics, market and more." width="100%"></a>
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_full.jpg" alt="Full version — The whole cockpit is yours. 28 highlights: multi-window, Hub, heal, buff, potions, targeting, UI editor, rules, statistics, market and more." width="100%"></a>
 
 <img src="media/launch_eco.jpg" alt="One cockpit, three ways to fly higher: FlyPilot, FlyPilot/COpilot AI assistant, expandable packs" width="100%">
 
@@ -64,12 +63,12 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <div align="center">
 
-<b>Helper</b> · <b>Checker</b> · <b>Trainer</b> — works offline on your PC. Three ways to get it:<br>
+<b>Helper</b> · <b>Checker</b> · <b>Trainer</b> — on your PC, offline after the first setup. Three ways to get it:<br>
 <a href="https://flypilot4.gumroad.com/l/thbeo"><img src="https://img.shields.io/badge/CORE-€14.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Core"></a>&nbsp;
 <a href="https://flypilot4.gumroad.com/l/yzdco"><img src="https://img.shields.io/badge/TRAINING_SET-€9.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Training Set"></a>&nbsp;
 <a href="https://flypilot4.gumroad.com/l/azcott"><img src="https://img.shields.io/badge/COMPLETE-€19.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Complete"></a>
 
-<sub>Training Set = training data only (2,600+ ready-made trained answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete = Core + Training Set with one key (€19.99 instead of €24.98, you save €4.99). System requirements: FlyPilot, Windows 10 (1903+) / 11 64-bit; <b>internet needed on first start</b> — the AI platform (Ollama) and the models are downloaded and set up automatically (about 11 GB); about 16 GB free disk space; 16 GB RAM recommended (8–16 GB: one smaller model). Works offline afterwards.</sub>
+<sub>Training Set = training data only (countless ready-made answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete = Core + Training Set with one key (€19.99 instead of €24.98, you save €4.99). System requirements: FlyPilot, Windows 10 (1903+) / 11 64-bit; <b>internet needed on first start</b> — the AI platform (Ollama) and the models are downloaded and set up automatically (about 11 GB); about 16 GB free disk space; 16 GB RAM recommended (8–16 GB: one smaller model). Works offline afterwards.</sub>
 
 </div>
 
@@ -96,7 +95,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <img src="media/sec_themes.jpg" alt="Your cockpit, your style" width="100%">
 
-<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing_noprice.jpg" alt="Rise above the grind — one-time payment, lifetime license" width="100%"></a>
+<a href="https://flypilot4.gumroad.com/l/flypilot"><img src="media/sec_pricing_noprice.jpg" alt="One-time payment, lifetime license" width="100%"></a>
 
 <br>
 
@@ -109,12 +108,12 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>Windows says “Windows protected your PC”. What do I do?</b></summary>
-<br>FlyPilot is new and not code-signed, so Windows SmartScreen shows this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once.
+<br>The FlyPilot program is not code-signed, so Windows SmartScreen may show this on first start. Click <b>More info</b>, then <b>Run anyway</b>. You only do this once. The FlyPilot.exe launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware.
 </details>
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>Every release is scanned on VirusTotal. The main library that holds all of FlyPilot's code (<code>App\FlyPilot.dll</code>, <a href="https://www.virustotal.com/gui/file/aa592c1d8ed12b05d5682050186929f08933eaf3b6ddee3ba23a1a52edfae320">0/69</a>) and the small program starter (<code>App\FlyPilot.exe</code>, <a href="https://www.virustotal.com/gui/file/37835e15f2111702a2737ae292dfc1997777dd1cc2c25ecff80e1847df0ecf66">0/69</a>) are clean. The launcher that installs updates (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners — a common false positive for new, unsigned programs. Microsoft Defender and the other major antivirus engines detect nothing. Download zip: <a href="https://www.virustotal.com/gui/file/1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea">0/62</a>.<br>SHA-256 of <code>FlyPilot_1.1.8.zip</code>: <code>1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea</code>
+<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.9.zip</code>: <code>771bd97a26166446999d352bc568698e6a333e0f93d61a0842db728896b38b16</code>
 </details>
 
 <details>
@@ -134,12 +133,12 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>What is FlyPilot/COpilot? Do I need it?</b></summary>
-<br>Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot: it runs your commands (“heal on”, “give buffs”), explains why something did not fire, and teaches every setting. It runs on your own PC, needs no internet after the first setup and changes settings only with your approval. It is sold separately: <a href="https://flypilot4.gumroad.com/l/thbeo">Core</a> (the program, €14.99), <a href="https://flypilot4.gumroad.com/l/yzdco">Training Set</a> (2,600+ ready-made trained answers, needs Core, €9.99) or <a href="https://flypilot4.gumroad.com/l/azcott">Complete</a> (both, one key, €19.99, saves €4.99). On first start it downloads and sets up the AI platform (Ollama) and the models by itself (internet, about 11 GB download, about 16 GB free space); long answers take seconds to minutes depending on your PC.
+<br>Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot: it runs your commands (“heal on”, “give buffs”), explains why something did not fire, and teaches every setting. It runs on your own PC, needs no internet after the first setup and changes settings only with your approval. It is sold separately: <a href="https://flypilot4.gumroad.com/l/thbeo">Core</a> (the program, €14.99), <a href="https://flypilot4.gumroad.com/l/yzdco">Training Set</a> (countless ready-made answers, needs Core, €9.99) or <a href="https://flypilot4.gumroad.com/l/azcott">Complete</a> (both, one key, €19.99, saves €4.99). On first start it downloads and sets up the AI platform (Ollama) and the models by itself (internet, about 11 GB download, about 16 GB free space); long answers take seconds to minutes depending on your PC.
 </details>
 
 <details>
 <summary><b>What are expandable packs?</b></summary>
-<br>Add-on packs change how FlyPilot looks and lays out. The first one is <a href="https://flypilot4.gumroad.com/l/iotqae">Lines</a> (€8.99; thin lines, no boxes; needs FlyPilot 1.1.1+ with a full licence, install via Settings &gt; Packs &gt; Add pack…). Packs are signed, install in one click and add to the version you already own; more are planned.
+<br>Add-on packs change how FlyPilot looks and lays out. Available now: <a href="https://flypilot4.gumroad.com/l/iotqae">Lines</a> (€8.99; thin lines, no boxes; needs FlyPilot 1.1.1+ with a full licence, install via Settings &gt; Packs &gt; Add pack…) and <a href="https://flypilot4.gumroad.com/l/awect">Golden Wings</a> (€12.99; golden-winged Hub). Packs are signed, install in one click and add to the version you already own.
 </details>
 
 <details>
