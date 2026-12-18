@@ -68,7 +68,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 <a href="https://flypilot4.gumroad.com/l/yzdco"><img src="https://img.shields.io/badge/TRAINING_SET-€9.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Training Set"></a>&nbsp;
 <a href="https://flypilot4.gumroad.com/l/azcott"><img src="https://img.shields.io/badge/COMPLETE-€19.99-E9C46A?style=for-the-badge&labelColor=0F1612" alt="FlyPilot/COpilot Complete"></a>
 
-<sub>Training Set = training data only (countless ready-made answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete = Core + Training Set with one key (€19.99 instead of €24.98, you save €4.99). System requirements: FlyPilot, Windows 10 (1903+) / 11 64-bit; <b>internet needed on first start</b> — the AI platform (Ollama) and the models are downloaded and set up automatically (about 11 GB); about 16 GB free disk space; 16 GB RAM recommended (8–16 GB: one smaller model). Works offline afterwards.</sub>
+<sub>Training Set = training data only (countless ready-made answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete = Core + Training Set with one key (€19.99 instead of €24.98, you save €4.99). System requirements: FlyPilot, Windows 10 (1903+) / 11 64-bit; <b>internet needed on first start</b> — the AI platform (Ollama) and the models are downloaded and set up automatically (about 6 GB); about 11 GB free disk space; 16 GB RAM recommended (8–16 GB: one smaller model). Works offline afterwards.</sub>
 
 </div>
 
@@ -133,7 +133,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>What is FlyPilot/COpilot? Do I need it?</b></summary>
-<br>Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot: it runs your commands (“heal on”, “give buffs”), explains why something did not fire, and teaches every setting. It runs on your own PC, needs no internet after the first setup and changes settings only with your approval. It is sold separately: <a href="https://flypilot4.gumroad.com/l/thbeo">Core</a> (the program, €14.99), <a href="https://flypilot4.gumroad.com/l/yzdco">Training Set</a> (countless ready-made answers, needs Core, €9.99) or <a href="https://flypilot4.gumroad.com/l/azcott">Complete</a> (both, one key, €19.99, saves €4.99). On first start it downloads and sets up the AI platform (Ollama) and the models by itself (internet, about 11 GB download, about 16 GB free space); long answers take seconds to minutes depending on your PC.
+<br>Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot: it runs your commands (“heal on”, “give buffs”), explains why something did not fire, and teaches every setting. It runs on your own PC, needs no internet after the first setup and changes settings only with your approval. It is sold separately: <a href="https://flypilot4.gumroad.com/l/thbeo">Core</a> (the program, €14.99), <a href="https://flypilot4.gumroad.com/l/yzdco">Training Set</a> (countless ready-made answers, needs Core, €9.99) or <a href="https://flypilot4.gumroad.com/l/azcott">Complete</a> (both, one key, €19.99, saves €4.99). On first start it downloads and sets up the AI platform (Ollama) and the models by itself (internet, about 6 GB download, about 11 GB free space); long answers take seconds to minutes depending on your PC.
 </details>
 
 <details>
