@@ -1,14 +1,14 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "Telefondan da kullan: FlyPilot Mobile (FlyPilot 1.1.8 ve üstü) ile FlyPilot/COpilot'a telefonundan yaz, değişiklikleri onayla. Telefonla ilgili sorulara (bağlanma, bildirim, canlı görüntü) cevap verir. Geri bildirim düzeltmeleri ve iki İngilizce metin.",
-    "en": "Use it from your phone too: with FlyPilot Mobile (FlyPilot 1.1.8 or newer) message FlyPilot/COpilot from your phone and approve its changes. It now answers phone questions (pairing, notifications, live view). Feedback fixes and two English texts."
+    "tr": "Güncel telefon bilgisi: FlyPilot Mobile lisansının telefonda neyi açtığını (kumanda, ayarlar, canlı görüntü, COpilot) ve oyun başlatma sorularını doğru cevaplar.",
+    "en": "Up-to-date phone answers: explains what the FlyPilot Mobile license opens on the phone (remote control, settings, live view, COpilot) and answers game start questions correctly."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.4/FlyPilot-COpilot_program_1.4.4.zip",
-    "sha256": "6e55118fe4aba9518bce5c02ea04b329e676f9761c5cc4d4a86f548e04be6001",
-    "size": 70763247
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.5/FlyPilot-COpilot_program_1.4.5.zip",
+    "sha256": "3b0e3435b684353f615f60e88f1a36d1680a3bb6676b7bf8fd358ed0266df588",
+    "size": 70763244
   },
-  "sig": "hnjUMHRw9KijMfKmZiNzCP0ZNdiMWBFq1hJmv36SVZvU+6h1iIlK29Ar+qroNCaK00quRiGzFMwCGNiBzhJOCQ=="
+  "sig": "860lqtDLDWZ52t/5P4f1o/euYHKwbtMrHaeSWwb55gBTxZUjY9HkAFI4OVuoD2QIGlcoC1dr/JvmP2JOyYetfg=="
 }
