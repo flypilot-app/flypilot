@@ -34,7 +34,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <a href="https://youtu.be/vEzHrzFr0RA"><img src="docs/mobile/video.jpg" alt="Watch the FlyPilot Mobile video" width="100%"></a><br><a href="https://youtu.be/vEzHrzFr0RA"><b>&#9654; Watch the FlyPilot Mobile video</b></a>
 
-<p>Alerts on your phone, live view and touch, start your games, start and stop modules together, change settings on the go, red emergency stop. Android and iPhone, no app store. FlyPilot on your PC is required.<br><a href="https://flypilot-app.github.io/flypilot/mobile/"><b>Discover FlyPilot Mobile</b></a></p>
+<p>Alerts on your phone, live view and touch, start your games, start and stop modules together, change settings on the go, red emergency stop. Android and iPhone, no app store. FlyPilot on your PC is required. Mobile is a one-time add-on: <a href="https://flypilot4.gumroad.com/l/vafogo">€12.99</a>, or <a href="https://flypilot4.gumroad.com/l/lypwys">FlyPilot + Mobile €32.99</a> (one key unlocks both).<br><a href="https://flypilot-app.github.io/flypilot/mobile/"><b>Discover FlyPilot Mobile</b></a></p>
 
 <sub>The FlyPilot.exe launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware.</sub>
 
