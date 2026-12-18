@@ -1,11 +1,11 @@
 {
-  "version": "1.1.8",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.8/FlyPilot_1.1.8.zip",
-  "sha256": "1ca8a28199010c3088f125f41c48a5fe4f2ebd32dec4e4ffbfd54cea61e60bea",
-  "size": 84815378,
+  "version": "1.1.9",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.9/FlyPilot_1.1.9.zip",
+  "sha256": "771bd97a26166446999d352bc568698e6a333e0f93d61a0842db728896b38b16",
+  "size": 84829546,
   "notes": {
-    "tr": "Yeni: FlyPilot Mobile. FlyPilot'u telefonundan izle, uyarı al, ayar değiştir, canlı görüntüyü aç, oyunlarını başlat (Hub › FlyPilot Mobile, QR kodu okut; Android ve iPhone, mağazadan indirme yok). Windows açılınca tepside başlayabilir. Altın logo ve Hub katman düzeltmeleri.",
-    "en": "New: FlyPilot Mobile. Watch FlyPilot from your phone, get alerts, change settings, open the live view and start your games (Hub › FlyPilot Mobile, scan the QR code; Android and iPhone, no app store). FlyPilot can start in the tray with Windows. Gold logo and Hub layering fixes."
+    "tr": "Yeni: FlyPilot Mobile lisansı. Durum, uyarılar ve acil durdurma telefonda lisanssız da çalışır; telefondan kumanda, ayarlar, canlı görüntü, araçlar ve COpilot FlyPilot Mobile (ya da FlyPilot + Mobile) lisansıyla açılır. Anahtarı Ayarlar › Lisans'a ya da FlyPilot Mobile penceresine gir. Küçük düzeltmeler.",
+    "en": "New: FlyPilot Mobile license. Status, alerts and emergency stop work on the phone without it; remote control, settings, live view, tools and COpilot from the phone open with a FlyPilot Mobile (or FlyPilot + Mobile) license. Enter the key in Settings › License or in the FlyPilot Mobile window. Small fixes."
   },
-  "sig": "DiaagUDpatjhYssVh4lEqRcvU0A5Q95ZvGxpJxAiWHRlRofXVuNEO4lUvsA6Alw65/y7VOxZEW4dWdosLXaDqw=="
+  "sig": "7sO56+rnlSGAG4g0jayrPC/VwOssuSzdFugph6h3GuF8X+ROoImeycni+O6lrh/23wpH20eK2VYOFcfMJ+8nmA=="
 }
