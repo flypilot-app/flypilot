@@ -82,7 +82,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <img src="media/launch_lines-modes.jpg" alt="Lines strip and dot" width="100%">
 
-<img src="media/launch_packs.jpg" alt="Make it yours: add packs. More packs on the way." width="100%">
+<img src="media/launch_packs.jpg" alt="Make it yours: add packs. Lines and Golden Wings." width="100%">
 
 <div align="center"><sub>Lines needs FlyPilot 1.1.1+ with a full licence (in the trial it installs but stays inactive). Install via Settings &gt; Packs &gt; Add pack…</sub></div>
 
@@ -138,7 +138,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>What are expandable packs?</b></summary>
-<br>Add-on packs change how FlyPilot looks and lays out. Available now: <a href="https://flypilot4.gumroad.com/l/iotqae">Lines</a> (€8.99; thin lines, no boxes; needs FlyPilot 1.1.1+ with a full licence, install via Settings &gt; Packs &gt; Add pack…) and <a href="https://flypilot4.gumroad.com/l/awect">Golden Wings</a> (€12.99; golden-winged Hub). Packs are signed, install in one click and add to the version you already own.
+<br>Add-on packs change how FlyPilot looks and lays out. Available now: <a href="https://flypilot4.gumroad.com/l/iotqae">Lines</a> (€8.99; thin-line look; needs FlyPilot 1.1.1+ with a full licence, install via Settings &gt; Packs &gt; Add pack…) and <a href="https://flypilot4.gumroad.com/l/awect">Golden Wings</a> (€12.99; golden-winged Hub). Packs are signed, install in one click and add to the version you already own.
 </details>
 
 <details>
