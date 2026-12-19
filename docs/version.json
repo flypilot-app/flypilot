@@ -1,11 +1,11 @@
 {
-  "version": "1.1.9",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.9/FlyPilot_1.1.9.zip",
-  "sha256": "771bd97a26166446999d352bc568698e6a333e0f93d61a0842db728896b38b16",
-  "size": 84829546,
+  "version": "1.1.10",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.10/FlyPilot_1.1.10.zip",
+  "sha256": "00c463be1ba3f219a2763efb8d90dfaa99cc5caf1aef29f15f431cc46c3d3015",
+  "size": 84857193,
   "notes": {
-    "tr": "Yeni: FlyPilot Mobile lisansı. Durum, uyarılar ve acil durdurma telefonda lisanssız da çalışır; telefondan kumanda, ayarlar, canlı görüntü, araçlar ve COpilot FlyPilot Mobile (ya da FlyPilot + Mobile) lisansıyla açılır. Anahtarı Ayarlar › Lisans'a ya da FlyPilot Mobile penceresine gir. Küçük düzeltmeler.",
-    "en": "New: FlyPilot Mobile license. Status, alerts and emergency stop work on the phone without it; remote control, settings, live view, tools and COpilot from the phone open with a FlyPilot Mobile (or FlyPilot + Mobile) license. Enter the key in Settings › License or in the FlyPilot Mobile window. Small fixes."
+    "tr": "FlyPilot/COpilot yardımı düzeltildi: COpilot ilk açılışta yapay zekâ platformunu ve modeli indirmek için internet ister, sonra çevrimdışı çalışır. Küçük düzeltmeler.",
+    "en": "FlyPilot/COpilot help corrected: COpilot needs internet on first start to download the AI platform and model, then works offline. Small fixes."
   },
-  "sig": "7sO56+rnlSGAG4g0jayrPC/VwOssuSzdFugph6h3GuF8X+ROoImeycni+O6lrh/23wpH20eK2VYOFcfMJ+8nmA=="
+  "sig": "KFYzbPKAbseF0dLnQhRCAnXomKZH/h85AZokU6DrMEE0VpjSS9PVjlYlYPiIfaHXkcyWTAH72dEXOQiax+s/5Q=="
 }
