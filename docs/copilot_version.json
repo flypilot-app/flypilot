@@ -1,14 +1,14 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.8",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "\"Nasıl kurulur\" soruları artık programın yardım sayfasındaki adımlarla cevaplanır. Yapay zekâ platformunun indirme boyutu kurulum ekranında doğru gösterilir.",
-    "en": "\"How do I set up\" questions are now answered with the steps from the program's help page. The setup screen shows the correct download size for the AI platform."
+    "tr": "Kurulumla ilgili kısa sorulara, yardımda tarifi olmasa da net bir cevap ve doğru yardım sayfasının bağlantısı verilir. Bilgi kartları FlyPilot'un yeni Basit / Gelişmiş ayar düzenine göre güncellendi.",
+    "en": "Short setup questions now get a clear answer and a link to the right help page, even when the help has no step-by-step guide for them. Knowledge cards were updated for FlyPilot's new Simple / Advanced settings layout."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.7/FlyPilot-COpilot_program_1.4.7.zip",
-    "sha256": "48692c737780efed0c0e0c98bc38f88c6027388de45cac038c8e51ea72b1b561",
-    "size": 70772173
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.8/FlyPilot-COpilot_program_1.4.8.zip",
+    "sha256": "f67eb3dddaab177ba561d9f61249483153e3700e8bd02b3a845b8545cdf52f54",
+    "size": 70773325
   },
-  "sig": "5zXjpn8fm6a9siGAi7E4vYmoEN1y58xEjgI4XcM2W0XTFYsJi9wvLIxlE+i3tnV1G7msFsuPtqLyB1VGKw8mcw=="
+  "sig": "ZBH3u5vPv9OsScz2osQOm5ksBPgD5A04OMzedQhrHkwYfThTT8yccVnW5hnzkw1qLe35ch+rD/v8Tvyi+vcMaw=="
 }
