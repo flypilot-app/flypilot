@@ -29,6 +29,8 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <a href="https://youtu.be/_AJRCzQF1_I"><img src="https://i.ytimg.com/vi/_AJRCzQF1_I/maxresdefault.jpg" alt="Watch: One pilot. The whole fleet." width="100%"></a><br><a href="https://youtu.be/_AJRCzQF1_I"><b>&#9654; One pilot. The whole fleet. (40 s)</b></a>
 
+<a href="https://youtu.be/fraADdfaVn8"><img src="https://i.ytimg.com/vi/fraADdfaVn8/maxresdefault.jpg" alt="Watch: Open the toolbox. 12 tools in one Hub." width="100%"></a><br><a href="https://youtu.be/fraADdfaVn8"><b>&#9654; Open the toolbox. 12 tools in one Hub. (60 s)</b></a>
+
 </div>
 
 <div align="center">
