@@ -1,11 +1,11 @@
 {
-  "version": "1.1.10",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.10/FlyPilot_1.1.10.zip",
-  "sha256": "00c463be1ba3f219a2763efb8d90dfaa99cc5caf1aef29f15f431cc46c3d3015",
-  "size": 84857193,
+  "version": "1.1.11",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.11/FlyPilot_1.1.11.zip",
+  "sha256": "92eaebb84fe8c6153165901c2161d84b045d6b62885eaa57cb5676b16ac4187a",
+  "size": 84882553,
   "notes": {
-    "tr": "FlyPilot/COpilot yardımı düzeltildi: COpilot ilk açılışta yapay zekâ platformunu ve modeli indirmek için internet ister, sonra çevrimdışı çalışır. Küçük düzeltmeler.",
-    "en": "FlyPilot/COpilot help corrected: COpilot needs internet on first start to download the AI platform and model, then works offline. Small fixes."
+    "tr": "Önemli düzeltme: oyun önde değilken tuşlar artık yazı yazdığın pencereye düşmez. Telefondan tam ekran kamera, imleci gizleyen oyunlarda da döner. Başka oyunlarda bar okuma iyileşti.",
+    "en": "Important fix: key presses no longer land in the window you are typing in when the game is not in front. Full-screen phone camera now turns in mouse-look games. Better bar reading in other games."
   },
-  "sig": "KFYzbPKAbseF0dLnQhRCAnXomKZH/h85AZokU6DrMEE0VpjSS9PVjlYlYPiIfaHXkcyWTAH72dEXOQiax+s/5Q=="
+  "sig": "iR4/2CC9CLWfrIH8gl+f4wd+aIwVHefuFsoT1ft+Cp/GejkhzxYmE4PxTNBWbFNyvwmDRdMby0DaVxpduqMoKg=="
 }
