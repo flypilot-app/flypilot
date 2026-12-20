@@ -1,14 +1,14 @@
 {
-  "version": "1.4.8",
+  "version": "1.4.9",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "Kurulumla ilgili kısa sorulara, yardımda tarifi olmasa da net bir cevap ve doğru yardım sayfasının bağlantısı verilir. Bilgi kartları FlyPilot'un yeni Basit / Gelişmiş ayar düzenine göre güncellendi.",
-    "en": "Short setup questions now get a clear answer and a link to the right help page, even when the help has no step-by-step guide for them. Knowledge cards were updated for FlyPilot's new Simple / Advanced settings layout."
+    "tr": "Destek e-posta adresi artık hello@flypilot.org. Küçük düzeltmeler.",
+    "en": "The support e-mail address is now hello@flypilot.org. Small fixes."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.8/FlyPilot-COpilot_program_1.4.8.zip",
-    "sha256": "f67eb3dddaab177ba561d9f61249483153e3700e8bd02b3a845b8545cdf52f54",
-    "size": 70773325
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.9/FlyPilot-COpilot_program_1.4.9.zip",
+    "sha256": "c7f48c8f6d886ecd0f710a876bcd4a63230e685f959e1f52d299aaf29e32ec62",
+    "size": 70773318
   },
-  "sig": "ZBH3u5vPv9OsScz2osQOm5ksBPgD5A04OMzedQhrHkwYfThTT8yccVnW5hnzkw1qLe35ch+rD/v8Tvyi+vcMaw=="
+  "sig": "YfuC3pSPnw08TyMZ8zHPCzHThDcL339Bsa0Er2IEbOW03e+qNgaE/g9+thX54dcK4JN26APJBLhpH8CglJ/hbw=="
 }
