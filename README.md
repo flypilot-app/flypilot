@@ -27,6 +27,12 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <div align="center">
 
+<a href="https://youtu.be/_AJRCzQF1_I"><img src="https://i.ytimg.com/vi/_AJRCzQF1_I/maxresdefault.jpg" alt="Watch: One pilot. The whole fleet." width="100%"></a><br><a href="https://youtu.be/_AJRCzQF1_I"><b>&#9654; One pilot. The whole fleet. (40 s)</b></a>
+
+</div>
+
+<div align="center">
+
 <h2>FlyPilot Mobile is live — your hub, on your phone</h2>
 
 <a href="https://flypilot-app.github.io/flypilot/mobile/"><img src="docs/mobile/kahraman_genis.jpg" alt="FlyPilot Mobile on a phone" width="100%"></a>
