@@ -113,7 +113,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.10.zip</code>: <code>00c463be1ba3f219a2763efb8d90dfaa99cc5caf1aef29f15f431cc46c3d3015</code>
+<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.11.zip</code>: <code>92eaebb84fe8c6153165901c2161d84b045d6b62885eaa57cb5676b16ac4187a</code>
 </details>
 
 <details>
