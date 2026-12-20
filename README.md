@@ -92,6 +92,10 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <img src="media/launch_lines-modes.jpg" alt="Lines strip and dot" width="100%">
 
+<img src="media/lines_icons_en.png" alt="White icons, on the house. 74 Cooldown icons, free with the Lines theme." width="100%">
+
+<p align="center"><b>74 white icons, free with Lines.</b> A thin white line icon set for your Cooldown strip, as a second file next to the theme (FlyPilot_White_Icons.zip).<br>To use them: Settings › Packs › Install from file… › Install icon pack (.zip)… and pick the zip; then choose an icon under "Ready-made icon set" in the Cooldown icon picker.</p>
+
 <img src="media/launch_packs.jpg" alt="Make it yours: add packs. Lines and Golden Wings." width="100%">
 
 <div align="center"><sub>Lines needs FlyPilot 1.1.1+ with a full licence (in the trial it installs but stays inactive). Install via Settings &gt; Packs &gt; Add pack…</sub></div>
