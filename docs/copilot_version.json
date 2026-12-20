@@ -1,14 +1,14 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "Doğru bilgi: COpilot ilk açılışta yapay zekâ platformunu ve modeli indirmek için internet ister (yaklaşık 6 GB indirme, 11 GB boş disk), sonra çevrimdışı çalışır. Pencere ve cevap metinleri buna göre düzeltildi.",
-    "en": "Accurate info: COpilot needs internet on first start to download the AI platform and model (about 6 GB download, 11 GB free disk), then works offline. Window and answer texts corrected."
+    "tr": "\"Nasıl kurulur\" soruları artık programın yardım sayfasındaki adımlarla cevaplanır. Yapay zekâ platformunun indirme boyutu kurulum ekranında doğru gösterilir.",
+    "en": "\"How do I set up\" questions are now answered with the steps from the program's help page. The setup screen shows the correct download size for the AI platform."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.6/FlyPilot-COpilot_program_1.4.6.zip",
-    "sha256": "2b7ae62705d4a17b15bce66d0a0e0eb6a4d24a58c4183147d741e7b952b39e79",
-    "size": 70763487
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.7/FlyPilot-COpilot_program_1.4.7.zip",
+    "sha256": "48692c737780efed0c0e0c98bc38f88c6027388de45cac038c8e51ea72b1b561",
+    "size": 70772173
   },
-  "sig": "ixQT5YvsOUnsUxB0tSECE8TRSEBnxkM3MgthKKWQPWswMd3aVNi4rrw1j8NSK/wra0/xj2vya/f9XtoeS1Z8lw=="
+  "sig": "5zXjpn8fm6a9siGAi7E4vYmoEN1y58xEjgI4XcM2W0XTFYsJi9wvLIxlE+i3tnV1G7msFsuPtqLyB1VGKw8mcw=="
 }
