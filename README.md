@@ -57,6 +57,8 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <h2 align="center">FlyPilot/COpilot — the AI assistant that knows FlyPilot</h2>
 
+<a href="https://youtu.be/3PeNcWAOeGE"><img src="https://i.ytimg.com/vi/3PeNcWAOeGE/maxresdefault.jpg" alt="Watch: The manual that answers back." width="100%"></a><br><a href="https://youtu.be/3PeNcWAOeGE"><b>&#9654; The manual that answers back. (40 s)</b></a>
+
 <a href="https://flypilot4.gumroad.com/l/thbeo"><img src="media/launch_core-cover.jpg" alt="FlyPilot/COpilot — Ask. It does." width="100%"></a>
 
 <img src="media/launch_copilot-hello.jpg" alt="Hello, I am FlyPilot's helper assistant. How can I help you?" width="100%">
