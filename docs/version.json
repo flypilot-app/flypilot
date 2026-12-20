@@ -1,11 +1,11 @@
 {
-  "version": "1.1.12",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.12/FlyPilot_1.1.12.zip",
-  "sha256": "7c36fc4902a26b288f2ff985527b8ede29dabf812d8288ef2dbf6a70b777695e",
-  "size": 84891437,
+  "version": "1.1.13",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.13/FlyPilot_1.1.13.zip",
+  "sha256": "27deef6ca730d65b954f62ba2b71be87d1db0aa9deaab571277f4dd9c3c8ba0c",
+  "size": 84891446,
   "notes": {
-    "tr": "Daha sade ayarlar: her sayfa önce en çok kullanılan ayarları gösterir, geri kalanlar Gelişmiş bölümünde. Hoş geldin ekranı masaüstüne kısayol koyabilir; kopyaladığın lisans anahtarı lisans kutusuna kendiliğinden yerleşir. Yardım sayfaları güncellendi.",
-    "en": "Simpler settings: each page first shows the settings you use most, the rest are under Advanced. The Welcome screen can put a shortcut on your desktop; a license key you copied is placed in the license box for you. Help pages were updated."
+    "tr": "Destek e-posta adresi artık hello@flypilot.org. Küçük düzeltmeler.",
+    "en": "The support e-mail address is now hello@flypilot.org. Small fixes."
   },
-  "sig": "za82gBFdJWajETXg91Qu3PkzUrN5drK/Yo8aA5vJKssax3ocD/8ptYO8cR0HM1shQWl7tO4e8lP3klAl87lxrA=="
+  "sig": "Nab+ZYvOTKS/1cJZN78tI7uJM3cFKPoSKjNQMVkeHYPNjAYpEyvXM16iyA79IsBABBfXVHLTttg3NkaXkw42SA=="
 }
