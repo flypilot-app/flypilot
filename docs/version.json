@@ -1,11 +1,11 @@
 {
-  "version": "1.1.11",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.11/FlyPilot_1.1.11.zip",
-  "sha256": "92eaebb84fe8c6153165901c2161d84b045d6b62885eaa57cb5676b16ac4187a",
-  "size": 84882553,
+  "version": "1.1.12",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.12/FlyPilot_1.1.12.zip",
+  "sha256": "7c36fc4902a26b288f2ff985527b8ede29dabf812d8288ef2dbf6a70b777695e",
+  "size": 84891437,
   "notes": {
-    "tr": "Önemli düzeltme: oyun önde değilken tuşlar artık yazı yazdığın pencereye düşmez. Telefondan tam ekran kamera, imleci gizleyen oyunlarda da döner. Başka oyunlarda bar okuma iyileşti.",
-    "en": "Important fix: key presses no longer land in the window you are typing in when the game is not in front. Full-screen phone camera now turns in mouse-look games. Better bar reading in other games."
+    "tr": "Daha sade ayarlar: her sayfa önce en çok kullanılan ayarları gösterir, geri kalanlar Gelişmiş bölümünde. Hoş geldin ekranı masaüstüne kısayol koyabilir; kopyaladığın lisans anahtarı lisans kutusuna kendiliğinden yerleşir. Yardım sayfaları güncellendi.",
+    "en": "Simpler settings: each page first shows the settings you use most, the rest are under Advanced. The Welcome screen can put a shortcut on your desktop; a license key you copied is placed in the license box for you. Help pages were updated."
   },
-  "sig": "iR4/2CC9CLWfrIH8gl+f4wd+aIwVHefuFsoT1ft+Cp/GejkhzxYmE4PxTNBWbFNyvwmDRdMby0DaVxpduqMoKg=="
+  "sig": "za82gBFdJWajETXg91Qu3PkzUrN5drK/Yo8aA5vJKssax3ocD/8ptYO8cR0HM1shQWl7tO4e8lP3klAl87lxrA=="
 }
