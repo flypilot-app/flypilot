@@ -1,14 +1,14 @@
 {
-  "version": "1.4.9",
+  "version": "1.4.10",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "Destek e-posta adresi artık hello@flypilot.org. Küçük düzeltmeler.",
-    "en": "The support e-mail address is now hello@flypilot.org. Small fixes."
+    "tr": "Bilgi kartları FlyPilot 1.1.15'e göre güncellendi: kalıcı lisans ve lisansı yeni bilgisayara taşıma. Küçük düzeltmeler.",
+    "en": "Knowledge cards were updated for FlyPilot 1.1.15: lasting license and moving your license to a new computer. Small fixes."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.9/FlyPilot-COpilot_program_1.4.9.zip",
-    "sha256": "c7f48c8f6d886ecd0f710a876bcd4a63230e685f959e1f52d299aaf29e32ec62",
-    "size": 70773318
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.10/FlyPilot-COpilot_program_1.4.10.zip",
+    "sha256": "572559e8c1487739db04392313a60b4ff67394b4b235ab39b5a1bf86dbb84917",
+    "size": 70773338
   },
-  "sig": "YfuC3pSPnw08TyMZ8zHPCzHThDcL339Bsa0Er2IEbOW03e+qNgaE/g9+thX54dcK4JN26APJBLhpH8CglJ/hbw=="
+  "sig": "R84FKrMcciuvjvoNqQYB/2f+yIqg875zdQE4HG+lJyxTrxqhFsLTgYxtHZZrK8sS11sGv+nVEYy93p8Znh2Jqw=="
 }
