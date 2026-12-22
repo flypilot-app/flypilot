@@ -38,6 +38,23 @@
       "downloadUrl": "",
       "minAppVersion": "1.1.8",
       "author": ""
+    },
+    {
+      "id": "alvorasas",
+      "type": "theme",
+      "name": { "tr": "Alvor Asas", "en": "Alvor Asas" },
+      "description": {
+        "tr": "Kanatlı altın bar, üç stil tek pakette: Şafak, Basit, Gelişmiş. Sol yuvalar seçilebilir (2–6), hazır setler, her stilin kendi iç sayfaları.",
+        "en": "Winged golden bar, three styles in one pack: Dawn, Simple, Advanced. Choosable left slots (2–6), presets, each style with its own inner pages."
+      },
+      "version": "1.0.0",
+      "price": "€12.99",
+      "url": "https://flypilot4.gumroad.com/l/cnqfad",
+      "preview": "packs/alvorasas.jpg",
+      "productId": "hFIEwdOdgFS_4LcmrJVNBA==",
+      "downloadUrl": "",
+      "minAppVersion": "1.1.14",
+      "author": ""
     }
   ]
 }
