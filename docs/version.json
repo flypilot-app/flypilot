@@ -1,11 +1,11 @@
 {
-  "version": "1.1.15",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.15/FlyPilot_1.1.15.zip",
-  "sha256": "a5adc45497a3184864dff63a4427606335a58396f48ff61162243b9b2c47a606",
-  "size": 84924330,
+  "version": "1.1.16",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.16/FlyPilot_1.1.16.zip",
+  "sha256": "2b14ce32d61914a82e4d2d9e395858eafb79be2602e4eb9bae3035bbd48ec942",
+  "size": 84985408,
   "notes": {
-    "tr": "Kalıcı lisans: bir kez doğrulandıktan sonra internet olmasa da tam sürüm açık kalır. Yeni bilgisayara geçince anahtarını gir, \"Bu bilgisayara taşı\"ya bas: tam sürüm hemen açılır, ücretsiz. Yardım sayfaları güncellendi; küçük düzeltmeler.",
-    "en": "Lasting license: once it has been checked, the full version stays open even without internet. On a new computer, enter your key and press \"Move to this computer\": the full version opens right away, free. Help pages updated; small fixes."
+    "tr": "Durum sayfasında yeni düğme: \"Neden basmadı?\". Program oyunu pencereden kendisi tanır. Tema aldıysan anahtarını yaz, tema kendiliğinden iner ve kurulur. Alanlarını oyun paketi olarak paylaşabilirsin. Yardımda en sık 3 iş; iade süresi 7 gün. Küçük düzeltmeler.",
+    "en": "New button on the Status page: \"Why didn't it press?\". The program recognizes the game from its window. Bought a theme? Enter your key and it downloads and installs by itself. Share your areas as a game pack. Help: the 3 most common jobs; refunds within 7 days. Small fixes."
   },
-  "sig": "HfqlU89NdAvfEMOJI/hI1fSvPhqEV3SpKp8kTs17+ioxiGX5dwFtT9qBdnDos2aE5Qh9Ku4qRb7KLdA7K2UAzA=="
+  "sig": "p/JETltohejuS9sH2O/nsAIBh8s4P0t4fv4z54gUgnkc5sMfnzfQCq1RHB3TI4P3XqKIiN1Dm7A5yL1YraopTA=="
 }
