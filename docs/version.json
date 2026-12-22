@@ -1,11 +1,11 @@
 {
-  "version": "1.1.13",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.13/FlyPilot_1.1.13.zip",
-  "sha256": "27deef6ca730d65b954f62ba2b71be87d1db0aa9deaab571277f4dd9c3c8ba0c",
-  "size": 84891446,
+  "version": "1.1.14",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.14/FlyPilot_1.1.14.zip",
+  "sha256": "1ba691a162ad1a188e42acedb7be66860349b8504d644f22506a1a40e046e83d",
+  "size": 84911742,
   "notes": {
-    "tr": "Destek e-posta adresi artık hello@flypilot.org. Küçük düzeltmeler.",
-    "en": "The support e-mail address is now hello@flypilot.org. Small fixes."
+    "tr": "Alvor Asas tema paketi desteği (altın kanatlı bar, üç stil: Şafak, Basit, Gelişmiş; paket ayrıca satılır). Telefon penceresinde İngilizce metinde düğme çakışması düzeltildi. Küçük düzeltmeler.",
+    "en": "Alvor Asas theme pack support (winged golden bar, three styles: Dawn, Simple, Advanced; the pack is sold separately). Phone window: fixed overlapping buttons with English text. Small fixes."
   },
-  "sig": "Nab+ZYvOTKS/1cJZN78tI7uJM3cFKPoSKjNQMVkeHYPNjAYpEyvXM16iyA79IsBABBfXVHLTttg3NkaXkw42SA=="
+  "sig": "dDpQoUbnKLELR/WzZp078UEsvbtHziEFGZFeQvOOEPGtRG5TaX4KOgG47tfnMFuHQ8CcaZjrag8TbZOGoIRi2A=="
 }
