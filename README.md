@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://flypilot-app.github.io/flypilot/"><img src="media/hero.gif" alt="FlyPilot — One pilot. Every client." width="100%"></a>
+<a href="https://flypilot.org/"><img src="media/hero.gif" alt="FlyPilot — One pilot. Every client." width="100%"></a>
 
 <br>
 
@@ -11,7 +11,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <a href="https://flypilot4.gumroad.com/l/flypilot"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fflypilot-app.github.io%2Fflypilot%2Fstatus.json&query=%24.badge.message&label=GET%20FLYPILOT&color=E9C46A&style=for-the-badge&labelColor=0F1612&cacheSeconds=900" alt="Get FlyPilot"></a>&nbsp;
 <a href="https://www.youtube.com/watch?v=tdUbzwrtsPw"><img src="https://img.shields.io/badge/WATCH_THE_TEASER-YouTube-E9C46A?style=for-the-badge&logo=youtube&logoColor=E9C46A&labelColor=0F1612" alt="Watch the teaser"></a>&nbsp;
-<a href="https://flypilot-app.github.io/flypilot/"><img src="https://img.shields.io/badge/WEBSITE-flypilot-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Website"></a>
+<a href="https://flypilot.org/"><img src="https://img.shields.io/badge/WEBSITE-flypilot-E9C46A?style=for-the-badge&labelColor=0F1612" alt="Website"></a>
 
 <br>
 
@@ -127,7 +127,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.11.zip</code>: <code>92eaebb84fe8c6153165901c2161d84b045d6b62885eaa57cb5676b16ac4187a</code>
+<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.14.zip</code>: <code>1ba691a162ad1a188e42acedb7be66860349b8504d644f22506a1a40e046e83d</code>
 </details>
 
 <details>
@@ -157,7 +157,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>Where do I get help?</b></summary>
-<br>The built-in help and first-run tour cover every setting. For anything else, email <b>flypilot.support@gmail.com</b>.
+<br>The built-in help and first-run tour cover every setting. For anything else, email <b>hello@flypilot.org</b>.
 </details>
 
 <br>
@@ -168,7 +168,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <b>ONE PILOT. EVERY CLIENT.</b>
 
-<a href="https://flypilot4.gumroad.com/l/flypilot">Gumroad</a> · <a href="https://www.youtube.com/@flypilotapp">YouTube</a> · <a href="https://flypilot-app.github.io/flypilot/">Website</a> · flypilot.support@gmail.com
+<a href="https://flypilot4.gumroad.com/l/flypilot">Gumroad</a> · <a href="https://www.youtube.com/@flypilotapp">YouTube</a> · <a href="https://flypilot.org/">Website</a> · hello@flypilot.org
 
 <sub>FlyPilot is an independent tool, not affiliated with any game publisher. Always follow the rules of the games you play.</sub>
 
