@@ -142,7 +142,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>How many computers can I use?</b></summary>
-<br>One license key works on one PC (lifetime, one-time payment). Changing PCs? Support resets your key. Refunds within 24 hours — see <a href="https://flypilot-app.github.io/flypilot/terms.html">Terms &amp; Refunds</a>.
+<br>One license key works on one PC (lifetime, one-time payment). Changing PCs? Support resets your key. Refunds within 7 days — see <a href="https://flypilot-app.github.io/flypilot/terms.html">Terms &amp; Refunds</a>.
 </details>
 
 <details>
