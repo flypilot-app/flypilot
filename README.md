@@ -4,6 +4,13 @@
 
 <br>
 
+<a href="https://youtu.be/L-Z55LJ6Bi8"><img src="https://i.ytimg.com/vi/L-Z55LJ6Bi8/maxresdefault.jpg" alt="FlyPilot: Let Go. A short film" width="100%"></a>
+
+<b>▶ Let Go. A short film</b>
+
+<br>
+
+
 <b>Multi-window toolkit for PC games — now with an AI assistant and expandable packs.</b><br>
 Run every game window from one elegant Hub — shared hotkeys, cooldown overlays, screen-reading helpers and per-window profiles.
 
