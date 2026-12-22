@@ -134,7 +134,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>Is it safe? (VirusTotal)</b></summary>
-<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.14.zip</code>: <code>1ba691a162ad1a188e42acedb7be66860349b8504d644f22506a1a40e046e83d</code>
+<br>The <code>FlyPilot.exe</code> launcher was reviewed by Microsoft Security Intelligence (December 2026): not malware. This covers the launcher only. On VirusTotal the launcher (<a href="https://www.virustotal.com/gui/file/57eb3132f2887e5abb24febd34639349ef288950a43454d2406172c1a79119d9">3/69</a>) is flagged only by a few lesser-known or machine-learning scanners, a common false positive for new, unsigned programs.<br>SHA-256 of <code>FlyPilot_1.1.16.zip</code>: <code>2b14ce32d61914a82e4d2d9e395858eafb79be2602e4eb9bae3035bbd48ec942</code>
 </details>
 
 <details>
@@ -149,7 +149,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <details>
 <summary><b>How many computers can I use?</b></summary>
-<br>One license key works on one PC (lifetime, one-time payment). Changing PCs? Support resets your key. Refunds within 7 days — see <a href="https://flypilot-app.github.io/flypilot/terms.html">Terms &amp; Refunds</a>.
+<br>One license key works on one PC (lifetime, one-time payment). Changing PCs? Enter your key on the new PC and press Move to this computer: free, once every 30 days (sooner: email support). Refunds within 7 days — see <a href="https://flypilot-app.github.io/flypilot/terms.html">Terms &amp; Refunds</a>.
 </details>
 
 <details>
