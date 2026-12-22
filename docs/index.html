@@ -337,7 +337,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
     <div class="center reveal">
       <div class="kick">Full version</div>
       <h2 style="margin-top:14px">The whole cockpit<br><span class="gold">is yours.</span></h2>
-      <p class="lead" style="margin-top:18px">One pilot. Every window. One lifetime license hands you the whole toolkit — every module, every tool.</p>
+      <p class="lead" style="margin-top:18px">One pilot. Every window. One lifetime license hands you the whole toolkit — every module, every tool. FlyPilot/COpilot, Mobile and theme packs are optional extras.</p>
     </div>
     <div class="fv" id="fv"></div>
     <div class="center reveal fv-more">
@@ -441,7 +441,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
       <ul>
         <li><svg><use href="#i-check"/></svg>All modules &amp; tools included</li>
         <li><svg><use href="#i-check"/></svg>1 PC per license · free PC transfer</li>
-        <li><svg><use href="#i-check"/></svg>Gold theme included</li>
+        <li><svg><use href="#i-check"/></svg>Four built-in themes</li>
         <li><svg><use href="#i-check"/></svg>English &amp; Türkçe interface + built-in help</li>
         <li><svg><use href="#i-check"/></svg>Instant delivery via Gumroad</li>
       </ul>
@@ -469,10 +469,10 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 40px;background:var(
         <a href="https://github.com/flypilot-app" aria-label="GitHub"><svg class="ico"><use href="#i-gh"/></svg></a>
         <a href="https://www.youtube.com/@flypilotapp" aria-label="YouTube"><svg class="ico"><use href="#i-yt"/></svg></a>
         <a href="https://flypilot4.gumroad.com/l/flypilot" aria-label="Gumroad store"><svg class="ico"><use href="#i-bag"/></svg></a>
-        <a href="mailto:flypilot.support@gmail.com" aria-label="Email support"><svg class="ico"><use href="#i-mail"/></svg></a>
+        <a href="mailto:hello@flypilot.org" aria-label="Email support"><svg class="ico"><use href="#i-mail"/></svg></a>
       </div>
     </div>
-    <div class="legal"><span>© 2026 FlyPilot · flypilot.support@gmail.com · <a href="terms.html">Terms &amp; Refunds</a></span><span>FlyPilot is an independent tool, not affiliated with any game publisher. Always follow the rules of the games you play.</span></div>
+    <div class="legal"><span>© 2026 FlyPilot · hello@flypilot.org · <a href="terms.html">Terms &amp; Refunds</a></span><span>FlyPilot is an independent tool, not affiliated with any game publisher. Always follow the rules of the games you play.</span></div>
   </div>
 </footer>
 
@@ -539,7 +539,7 @@ const faqs=[
  ['How many computers can I use?','One license key works on one PC (lifetime, one-time payment, free updates). Changing PCs or reinstalling Windows? Email support and we reset your key for free. Refunds within 24 hours — see <a href="terms.html">Terms &amp; Refunds</a>.'],
  ['What is FlyPilot/COpilot? Do I need it?','Optional. FlyPilot/COpilot is an AI assistant that knows FlyPilot and needs no internet after the first setup: Helper runs your commands, Checker finds the cause and fixes it with your OK, Trainer teaches every setting. Core is the program (€14.99). Training Set (€9.99) is training data only (countless ready-made answers), useless without Core; import via Settings &gt; Data &gt; Import training set… Complete (€19.99) is Core + Training Set with one key and saves €4.99 compared with buying both separately. System requirements: FlyPilot, Windows 10/11 64-bit; internet needed on first start, when the AI platform (Ollama) and the models are downloaded and set up automatically (about 6 GB); about 11 GB free disk space; 16 GB RAM recommended. Optional: voice typing needs the free whisper.cpp (whisper-cli.exe + a model file, not included; pick them once in COpilot Settings) — everything else works without it.'],
  ['What are expandable packs?','Add-on packs change how FlyPilot looks and lays out. Available now: Lines (€8.99): a thin-line look; and Golden Wings (€12.99): a golden-winged Hub. Lines needs FlyPilot 1.1.1 or newer with a full licence (in the trial it installs but stays inactive); install via Settings &gt; Packs &gt; Add pack…'],
- ['Where do I get help?','The built-in help (“Having a problem?”) and first-run tour cover every setting. For anything else, email flypilot.support@gmail.com and attach the diagnostics package (one click in the program).']];
+ ['Where do I get help?','The built-in help (“Having a problem?”) and first-run tour cover every setting. For anything else, email hello@flypilot.org and attach the diagnostics package (one click in the program).']];
 document.getElementById('faqs').innerHTML=faqs.map((q,i)=>`<details${i===3?' id="faq-safety"':''}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
 if(location.hash==='#faq-safety'){const d=document.getElementById('faq-safety');if(d){d.open=true;}}
 document.querySelectorAll('a[href="#faq-safety"]').forEach(a=>a.addEventListener('click',()=>{const d=document.getElementById('faq-safety');if(d)d.open=true;}));
