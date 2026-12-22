@@ -1,11 +1,11 @@
 {
-  "version": "1.1.14",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.14/FlyPilot_1.1.14.zip",
-  "sha256": "1ba691a162ad1a188e42acedb7be66860349b8504d644f22506a1a40e046e83d",
-  "size": 84911742,
+  "version": "1.1.15",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.15/FlyPilot_1.1.15.zip",
+  "sha256": "a5adc45497a3184864dff63a4427606335a58396f48ff61162243b9b2c47a606",
+  "size": 84924330,
   "notes": {
-    "tr": "Alvor Asas tema paketi desteği (altın kanatlı bar, üç stil: Şafak, Basit, Gelişmiş; paket ayrıca satılır). Telefon penceresinde İngilizce metinde düğme çakışması düzeltildi. Küçük düzeltmeler.",
-    "en": "Alvor Asas theme pack support (winged golden bar, three styles: Dawn, Simple, Advanced; the pack is sold separately). Phone window: fixed overlapping buttons with English text. Small fixes."
+    "tr": "Kalıcı lisans: bir kez doğrulandıktan sonra internet olmasa da tam sürüm açık kalır. Yeni bilgisayara geçince anahtarını gir, \"Bu bilgisayara taşı\"ya bas: tam sürüm hemen açılır, ücretsiz. Yardım sayfaları güncellendi; küçük düzeltmeler.",
+    "en": "Lasting license: once it has been checked, the full version stays open even without internet. On a new computer, enter your key and press \"Move to this computer\": the full version opens right away, free. Help pages updated; small fixes."
   },
-  "sig": "dDpQoUbnKLELR/WzZp078UEsvbtHziEFGZFeQvOOEPGtRG5TaX4KOgG47tfnMFuHQ8CcaZjrag8TbZOGoIRi2A=="
+  "sig": "HfqlU89NdAvfEMOJI/hI1fSvPhqEV3SpKp8kTs17+ioxiGX5dwFtT9qBdnDos2aE5Qh9Ku4qRb7KLdA7K2UAzA=="
 }
