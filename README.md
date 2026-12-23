@@ -56,7 +56,7 @@ Run every game window from one elegant Hub — shared hotkeys, cooldown overlays
 
 <br>
 
-<img src="media/sec_hub.jpg" alt="The Hub — Six windows. One mind." width="100%">
+<img src="media/sec_hub.jpg" alt="The Hub — All your windows. No more Alt-Tab." width="100%">
 
 <img src="media/sec_features.jpg" alt="Features — Nothing missed. Nothing wasted." width="100%">
 
