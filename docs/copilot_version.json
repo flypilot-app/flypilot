@@ -1,14 +1,14 @@
 {
-  "version": "1.4.11",
+  "version": "1.4.12",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "İlk kurulumda indirme başlamadan bilgisayarına bakar (bellek, ekran kartı, boş yer) ve uygun mu, yavaş mı olur, yetmez mi söyler. Kurulum sorularında yardım sayfasına bağlantı verir. Bilgi kartları FlyPilot 1.1.16'ya göre güncellendi. Küçük düzeltmeler.",
-    "en": "On first setup it checks your PC before downloading (memory, graphics card, free space) and tells you whether it is suitable, may be slow or is not enough. Setup questions now link to the help page. Knowledge cards were updated for FlyPilot 1.1.16. Small fixes."
+    "tr": "FlyPilot 1.1.17 yeniliklerini bilir: Son 30 saniye, Pencere takası, Üstte sabit rehber, Sesli haberci, Işıkla uyarı, FPS / işlemci göstergesi ve Düzenini paylaş. Bilgi kartları güncellendi.",
+    "en": "Knows what is new in FlyPilot 1.1.17: Last 30 seconds, Window swap, Pinned guide, Voice alerts, Light alerts, FPS / CPU gauge and Share your layout. Knowledge cards were updated."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.11/FlyPilot-COpilot_program_1.4.11.zip",
-    "sha256": "180dc693957469690484932d829d13c3e029bf6c36bb735865dbfe1f0a733ab3",
-    "size": 70780317
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.12/FlyPilot-COpilot_program_1.4.12.zip",
+    "sha256": "0adf30b714b5309a1931b98b26a7f70c8b39253924c14f4a1f682a360478ba93",
+    "size": 70780324
   },
-  "sig": "VYjq1+vUbIwINoMfRGO7hakPe9saC2AGAbBuLNCM3qwBGgJsa48Ie2msGpn/QXn95PWxAR1uDAq+YB3MJNJHAA=="
+  "sig": "wq26cDB7bB8ua+/VX3PvIfwXi0n3ONB7+1vXvS3ZeNrNiv1kUyRJjXrK4j8APmnNzFPE3NiJEZWAqfvnJMLJpg=="
 }

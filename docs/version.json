@@ -1,11 +1,11 @@
 {
-  "version": "1.1.16",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.16/FlyPilot_1.1.16.zip",
-  "sha256": "2b14ce32d61914a82e4d2d9e395858eafb79be2602e4eb9bae3035bbd48ec942",
-  "size": 84985408,
+  "version": "1.1.17",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.17/FlyPilot_1.1.17.zip",
+  "sha256": "c9c8c1a532773830a9f9ad876ec9ca7e1ba94ff718e716a6a14b919621adc6d7",
+  "size": 85080132,
   "notes": {
-    "tr": "Durum sayfasında yeni düğme: \"Neden basmadı?\". Program oyunu pencereden kendisi tanır. Tema aldıysan anahtarını yaz, tema kendiliğinden iner ve kurulur. Alanlarını oyun paketi olarak paylaşabilirsin. Yardımda en sık 3 iş; iade süresi 7 gün. Küçük düzeltmeler.",
-    "en": "New button on the Status page: \"Why didn't it press?\". The program recognizes the game from its window. Bought a theme? Enter your key and it downloads and installs by itself. Share your areas as a game pack. Help: the 3 most common jobs; refunds within 7 days. Small fixes."
+    "tr": "Üç yeni araç: Son 30 saniye (oyunun son 30 saniyesini sonradan videoya kaydeder, sessiz), Pencere takası, Üstte sabit rehber (kendi notun ve resmin). Ayarlarda: Sesli haberci, Işıkla uyarı, FPS / işlemci göstergesi, Düzenini paylaş. Hepsi kapalı gelir, istediğini açarsın. Küçük düzeltmeler.",
+    "en": "Three new tools: Last 30 seconds (saves the last 30 seconds of the game as a video afterwards, no sound), Window swap, Pinned guide (your own note and picture). In Settings: Voice alerts, Light alerts, FPS / CPU gauge, Share your layout. All come turned off; turn on the ones you want. Small fixes."
   },
-  "sig": "p/JETltohejuS9sH2O/nsAIBh8s4P0t4fv4z54gUgnkc5sMfnzfQCq1RHB3TI4P3XqKIiN1Dm7A5yL1YraopTA=="
+  "sig": "MGOG9UV6ttzK0yatSNwMGnhusF9yQ2+yh9a/eH4UtJuggP1PaRHIhkGtOV2WVUig5SdDb1cHxACrZrEAYCrhaQ=="
 }
