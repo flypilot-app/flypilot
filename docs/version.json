@@ -1,11 +1,11 @@
 {
-  "version": "1.1.17",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.17/FlyPilot_1.1.17.zip",
-  "sha256": "c9c8c1a532773830a9f9ad876ec9ca7e1ba94ff718e716a6a14b919621adc6d7",
-  "size": 85080132,
+  "version": "1.1.18",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.18/FlyPilot_1.1.18.zip",
+  "sha256": "1a68fcf246c908cdeaa196f789666e684b3851caf481ee073fca7c9898a1a93f",
+  "size": 85338147,
   "notes": {
-    "tr": "Üç yeni araç: Son 30 saniye (oyunun son 30 saniyesini sonradan videoya kaydeder, sessiz), Pencere takası, Üstte sabit rehber (kendi notun ve resmin). Ayarlarda: Sesli haberci, Işıkla uyarı, FPS / işlemci göstergesi, Düzenini paylaş. Hepsi kapalı gelir, istediğini açarsın. Küçük düzeltmeler.",
-    "en": "Three new tools: Last 30 seconds (saves the last 30 seconds of the game as a video afterwards, no sound), Window swap, Pinned guide (your own note and picture). In Settings: Voice alerts, Light alerts, FPS / CPU gauge, Share your layout. All come turned off; turn on the ones you want. Small fixes."
+    "tr": "Elle makro yazma, yeni Saat aracı, Yayıncı modu (OBS'te ad ve sohbet örtme), \"Ne yapmak istiyorsun?\" diye soran kurulum, AUTO ilerleyemiyorsa uyarı, içine bakılabilen tanı paketi. Yanlış \"öldü\", rengi değişen can barı ve aynı adlı iki oyun penceresi için düzeltmeler.",
+    "en": "Write macros by hand, a new Clock tool, Streamer mode (covers name and chat in OBS), a setup wizard that asks what you want to do, a warning when AUTO gets nowhere, a diagnostics package you can look inside. Fixes for false \"dead\", colour-changing health bars and two game windows with the same name."
   },
-  "sig": "MGOG9UV6ttzK0yatSNwMGnhusF9yQ2+yh9a/eH4UtJuggP1PaRHIhkGtOV2WVUig5SdDb1cHxACrZrEAYCrhaQ=="
+  "sig": "lZ3HXQ0FzV2wOCxXaHvSyPSY4F1x7T6T6Tdqld5lXLSYWv8YiNxeD8Eh9VQTQumsXAKFSznFRIAUJOr/DoDZIw=="
 }

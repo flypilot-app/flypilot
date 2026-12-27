@@ -1,14 +1,14 @@
 {
-  "version": "1.4.12",
+  "version": "1.4.13",
   "url": "https://app.gumroad.com/library",
   "notes": {
-    "tr": "FlyPilot 1.1.17 yeniliklerini bilir: Son 30 saniye, Pencere takası, Üstte sabit rehber, Sesli haberci, Işıkla uyarı, FPS / işlemci göstergesi ve Düzenini paylaş. Bilgi kartları güncellendi.",
-    "en": "Knows what is new in FlyPilot 1.1.17: Last 30 seconds, Window swap, Pinned guide, Voice alerts, Light alerts, FPS / CPU gauge and Share your layout. Knowledge cards were updated."
+    "tr": "Oyun rehberi: kendi notlarının klasörünü seç, COpilot yalnız onlardan internetsiz cevap versin (Ayarlar › Veri; kapalı gelir). Ayar cevaplarında \"Göster\": FlyPilot 1.1.18 ayarı açıp çevresine halka çizer. Bir hatadan sonra modelin yetenekleri artık yanlış hatırlanmaz. FlyPilot 1.1.18 yeniliklerini bilir.",
+    "en": "Game guide: choose a folder with your own notes and COpilot answers from them only, without internet (Settings › Data; off by default). \"Show me\" in setting answers: FlyPilot 1.1.18 opens the setting and draws a ring around it. The model's abilities are no longer remembered wrongly after an error. Knows what is new in FlyPilot 1.1.18."
   },
   "package": {
-    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.12/FlyPilot-COpilot_program_1.4.12.zip",
-    "sha256": "0adf30b714b5309a1931b98b26a7f70c8b39253924c14f4a1f682a360478ba93",
-    "size": 70780324
+    "url": "https://github.com/flypilot-app/copilot-releases/releases/download/c1.4.13/FlyPilot-COpilot_program_1.4.13.zip",
+    "sha256": "6ce34b1f02ec05316a8be54c394c83e15bd3fc9281cddd49a672d828bcc031de",
+    "size": 70799399
   },
-  "sig": "wq26cDB7bB8ua+/VX3PvIfwXi0n3ONB7+1vXvS3ZeNrNiv1kUyRJjXrK4j8APmnNzFPE3NiJEZWAqfvnJMLJpg=="
+  "sig": "fryjbS7sK0sV7DQMU8LqilQwOrX0zLG7OfMGt3V8T+6Jkn0lqIFEb6pkCstFUMnaFv1ihBsYCQ3/pyG0y1ggKQ=="
 }
