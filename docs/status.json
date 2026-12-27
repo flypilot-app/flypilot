@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T05:27:58Z",
+  "generated_utc": "2026-12-27T05:53:28Z",
   "heartbeat_utc": "2026-12-27T05:27:58Z",
   "badge": {
     "label": "GET FLYPILOT",
@@ -14,7 +14,7 @@
       "expected": 24.99,
       "actual": 24.99,
       "ok": true,
-      "checked_utc": "2026-12-26T05:51:17Z"
+      "checked_utc": "2026-12-27T05:53:28Z"
     },
     {
       "channel": "gumroad",
@@ -22,7 +22,7 @@
       "expected": 8.99,
       "actual": 8.99,
       "ok": true,
-      "checked_utc": "2026-12-26T05:51:17Z"
+      "checked_utc": "2026-12-27T05:53:28Z"
     },
     {
       "channel": "gumroad",
@@ -30,7 +30,7 @@
       "expected": 12.99,
       "actual": 12.99,
       "ok": true,
-      "checked_utc": "2026-12-26T05:51:17Z"
+      "checked_utc": "2026-12-27T05:53:28Z"
     },
     {
       "channel": "gumroad",
@@ -38,7 +38,7 @@
       "expected": 12.99,
       "actual": 12.99,
       "ok": true,
-      "checked_utc": "2026-12-26T05:51:17Z"
+      "checked_utc": "2026-12-27T05:53:28Z"
     },
     {
       "channel": "gumroad",
@@ -46,7 +46,7 @@
       "expected": 32.99,
       "actual": 32.99,
       "ok": true,
-      "checked_utc": "2026-12-26T05:51:17Z"
+      "checked_utc": "2026-12-27T05:53:28Z"
     }
   ],
   "errors": []
