@@ -1,11 +1,11 @@
 {
-  "version": "1.1.18",
-  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.18/FlyPilot_1.1.18.zip",
-  "sha256": "1a68fcf246c908cdeaa196f789666e684b3851caf481ee073fca7c9898a1a93f",
-  "size": 85338147,
+  "version": "1.1.19",
+  "url": "https://github.com/flypilot-app/flypilot/releases/download/v1.1.19/FlyPilot_1.1.19.zip",
+  "sha256": "e5845cfa8c1103204b67b60365ba83e1b9432a9c37bf6fdc20e297fc08976dcb",
+  "size": 86196604,
   "notes": {
-    "tr": "Elle makro yazma, yeni Saat aracı, Yayıncı modu (OBS'te ad ve sohbet örtme), \"Ne yapmak istiyorsun?\" diye soran kurulum, AUTO ilerleyemiyorsa uyarı, içine bakılabilen tanı paketi. Yanlış \"öldü\", rengi değişen can barı ve aynı adlı iki oyun penceresi için düzeltmeler.",
-    "en": "Write macros by hand, a new Clock tool, Streamer mode (covers name and chat in OBS), a setup wizard that asks what you want to do, a warning when AUTO gets nowhere, a diagnostics package you can look inside. Fixes for false \"dead\", colour-changing health bars and two game windows with the same name."
+    "tr": "Kurallarda tuşu basılı tutma, boş MP / FP göstergesini tanımlama, daha açıklayıcı uyarılar. Tuşlar biraz daha uzun basılır (100-120 ms); AUTO hedef seçimi için düzeltmeler.",
+    "en": "Holding a key in rules, setting up an empty MP / FP gauge, clearer warnings. Keys are pressed slightly longer (100-120 ms); fixes for AUTO target picking."
   },
-  "sig": "lZ3HXQ0FzV2wOCxXaHvSyPSY4F1x7T6T6Tdqld5lXLSYWv8YiNxeD8Eh9VQTQumsXAKFSznFRIAUJOr/DoDZIw=="
+  "sig": "4nWws7qWiKF/+BA4QllFBnWzSS0QeF9BtO3yr+5X4hcbLw+z8DlN8Y+/A+J6LE9cE3TIqUpUoUAu857Gqh6mnQ=="
 }
